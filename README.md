@@ -23,7 +23,7 @@ Windows x64 · Visual Studio 2022 17.14 / 2026 · 无需安装其他扩展 · [E
 
 ## 快速开始
 
-1. 关闭要安装扩展的 VS 实例，双击构建生成的 `artifacts/Release/KeyAtlas.vsix`。选择目标实例并完成安装。当前版本尚未发布到 Marketplace。
+1. 关闭要安装扩展的 VS 实例，双击构建生成的 `artifacts/Release/KeyAtlas-<版本号>.vsix`。选择目标实例并完成安装。当前版本尚未发布到 Marketplace。
 2. 打开 **工具 → KeyAtlas…**，或在 VS 命令窗口执行 `Tools.KeyAtlas`。
 3. 按快捷键或点击示例。录入两段按键时勾选“两段快捷键”，依次按 Ctrl+K、Ctrl+C。按 Esc 取消录入。
 4. 选择功能。找不到时按命令名称、命令 ID 或已有快捷键搜索，也可以点击“选择其他命令”展开完整列表。
@@ -81,7 +81,7 @@ pwsh -File .\build\Build.ps1
 pwsh -File .\build\Build.ps1 -VisualStudio 2026
 ```
 
-发行包优先使用 VS 2022 17.14 工具链。输出为 `artifacts/Release/KeyAtlas.vsix`。在 VS 中打开 [KeyAtlas.slnx](KeyAtlas.slnx)，使用 Debug 配置调试独立 Exp 实例。
+发行包优先使用 VS 2022 17.14 工具链。输出为 `artifacts/Release/KeyAtlas-<版本号>.vsix`，文件名中的版本号取自包内清单。在 VS 中打开 [KeyAtlas.slnx](KeyAtlas.slnx)，使用 Debug 配置调试独立 Exp 实例。
 
 | 目录 | 职责 |
 | --- | --- |

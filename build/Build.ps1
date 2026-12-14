@@ -35,8 +35,19 @@ try {
     foreach($asset in 'KeyAtlas.dll','KeyAtlas.png','KeyAtlas.Core.dll','KeyAtlas.pkgdef','dotnetCampus.Localizations.dll','extension.vsixmanifest','LICENSE.txt'){
         if(!$archive.GetEntry($asset)){ throw "Missing $asset" }
     }
+    # 用包内清单的版本命名发布文件，确保文件名与安装器显示的版本一致。
+    $manifestStream=$archive.GetEntry('extension.vsixmanifest').Open()
+    try {
+        $manifest=[xml]::new()
+        $manifest.Load($manifestStream)
+        $packageVersion=$manifest.PackageManifest.Metadata.Identity.Version
+        if ($packageVersion -notmatch '\A[0-9]+(?:\.[0-9]+){1,3}\z') {
+            throw 'VSIX manifest has a missing or invalid Identity Version'
+        }
+    } finally { $manifestStream.Dispose() }
 } finally { $archive.Dispose() }
 $out=Join-Path $root "artifacts\$Configuration"
 [void][IO.Directory]::CreateDirectory($out)
-Copy-Item -LiteralPath $package -Destination $out -Force
-Write-Host "VSIX $out\KeyAtlas.vsix"
+$artifact=Join-Path $out "KeyAtlas-$packageVersion.vsix"
+Copy-Item -LiteralPath $package -Destination $artifact -Force
+Write-Host "VSIX $artifact"

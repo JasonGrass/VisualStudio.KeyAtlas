@@ -21,6 +21,6 @@ KeyAtlas 是 Windows x64 上的进程内 VSIX。支持 Visual Studio 2022 17.14 
 
 ## 构建验证
 
-在根目录运行 `pwsh -File .\build\Build.ps1`。发行包优先由 VS 2022 17.14 构建，输出 `artifacts/Release/KeyAtlas.vsix`。需要单独验证新版工具链时使用 `-VisualStudio 2026`。解决方案依赖 VS SDK，不使用 dotnet build 替代 VS 发行打包。
+在根目录运行 `pwsh -File .\build\Build.ps1`。发行包优先由 VS 2022 17.14 构建，输出 `artifacts/Release/KeyAtlas-<版本号>.vsix`。需要单独验证新版工具链时使用 `-VisualStudio 2026`。解决方案依赖 VS SDK，不使用 dotnet build 替代 VS 发行打包。
 
 交付前检查 VSIX 内容，分别在两个版本的隔离实例中测试 Ctrl+N、Ctrl+K / Ctrl+C、作用范围、撤销、语言和帮助。说明哪些已经实测，哪些仅做单元验证。人工打开 GitHub 和赞赏页前先确认占位链接是否已更新。
