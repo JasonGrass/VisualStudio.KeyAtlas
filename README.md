@@ -1,6 +1,10 @@
 ﻿<p align="center"><img src="assets/KeyAtlas.png" width="76" alt="KeyAtlas"></p>
 
+[English](README.en.md) [简体中文](README.md)
+
 # KeyAtlas · Shortcut Explorer
+
+[![Visual Studio Marketplace](https://img.shields.io/badge/Visual%20Studio%20Marketplace-KeyAtlas-5C2D91?logo=visualstudio)](https://marketplace.visualstudio.com/items?itemName=KeyAtlas.KeyAtlas)
 
 KeyAtlas 是一款 Visual Studio 快捷键管理扩展，让你通过按键反查当前绑定、对比不同方案中的候选命令，并直接重新分配快捷键。
 
@@ -8,7 +12,6 @@ KeyAtlas 是一款 Visual Studio 快捷键管理扩展，让你通过按键反�
 
 **安装后从这里打开 → Visual Studio 菜单「工具 → KeyAtlas…」**（英文界面 **Tools → KeyAtlas…**）。也可以在 VS 命令窗口执行 `Tools.KeyAtlas`。
 
-Windows x64 · Visual Studio 2022 17.14 / 2026 · 无需安装其他扩展 · [English](README.en.md)
 
 ![从 Ctrl+N 反查命令，预览切换到新建项目](assets/screenshots/shortcut-zh.png)
 
@@ -23,17 +26,17 @@ Windows x64 · Visual Studio 2022 17.14 / 2026 · 无需安装其他扩展 · [E
 
 ## 快速开始
 
-1. 关闭要安装扩展的 VS 实例，双击构建生成的 `artifacts/Release/KeyAtlas-<版本号>.vsix`。选择目标实例并完成安装。当前版本尚未发布到 Marketplace。
+1. 若从本地构建安装，关闭目标 VS 实例，双击构建生成的 `artifacts/Release/KeyAtlas-<版本号>.vsix`，选择目标实例并完成安装。
 2. 打开 **工具 → KeyAtlas…**，或在 VS 命令窗口执行 `Tools.KeyAtlas`。
 3. 按快捷键或点击示例。录入两段按键时勾选“两段快捷键”，依次按 Ctrl+K、Ctrl+C。按 Esc 取消录入。
 4. 选择功能。找不到时按命令名称、命令 ID 或已有快捷键搜索，也可以点击“选择其他命令”展开完整列表。
 5. 选择范围，检查预览，点击 **保存**。在关闭窗口之前，可以点击 **撤销上次修改**。
 
-| 范围 | 选用场景 |
-| --- | --- |
-| 统一使用（默认） | 在全局绑定目标功能，移除可读取的同键局部覆盖。预览会列出受影响的范围。 |
-| 全局 | 只修改全局绑定，仍允许局部覆盖。 |
-| 文本编辑器、XAML 设计器等 | 仅修改所选范围，其他范围维持原样。 |
+| 范围                     | 选用场景                                                            |
+|--------------------------|---------------------------------------------------------------------|
+| 统一使用（默认）           | 在全局绑定目标功能，移除可读取的同键局部覆盖。预览会列出受影响的范围。 |
+| 全局                     | 只修改全局绑定，仍允许局部覆盖。                                      |
+| 文本编辑器、XAML 设计器等 | 仅修改所选范围，其他范围维持原样。                                    |
 
 “清除”仅清空录入框。单键与两段按键的前缀冲突时会阻止保存，避免覆盖整组命令。批量调整前建议通过 VS 的“导入和导出设置”备份键盘设置。
 
@@ -56,14 +59,14 @@ Windows x64 · Visual Studio 2022 17.14 / 2026 · 无需安装其他扩展 · [E
 
 ![搜索 .vsk 查看本机方案的文件路径](assets/screenshots/sources-zh.png)
 
-| 来源 | 可读取的内容 |
-| --- | --- |
-| 当前实例 | [EnvDTE.Command.Bindings](https://learn.microsoft.com/en-us/dotnet/api/envdte.command.bindings?view=visualstudiosdk-2022) 提供 VS 和其他扩展公开的绑定。加载扩展后点击“刷新”。 |
-| VS 键盘方案 | 按 VS 主版本读取默认方案和 8 套附加方案。核对 IDE 目录中 .vsk 文件的哈希，对新文件或变更的已知格式解析差异。VS 附带的 Visual Assist、ReSharper 同名方案与厂商扩展的方案分开列出。 |
-| [ReSharper](https://www.jetbrains.com/help/resharper/Reference__Keyboard_Shortcuts.html) | 从官方对照表提取 Visual Studio、IntelliJ IDEA 两套快照，共 202 条映射。 |
-| [CodeMaid](https://github.com/codecadwallader/codemaid/blob/dev/CodeMaid/CodeMaid.vsct) | 从 VSCT 提取 27 条默认映射，通过命令组 GUID 和编号匹配本机命令。 |
-| [Visual Assist](https://www.wholetomato.com/learn/keyboardshortcuts) | 目前提取两项已核对命令 ID 的导航键，Alt+G 和 Shift+Alt+O。 |
-| 自定义方案 | “导入方案”读取 .vssettings 的继承、移除与新增条目。只补充候选，不执行 VS 设置导入。 |
+| 来源                                                                                     | 可读取的内容                                                                                                                                                                 |
+|------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 当前实例                                                                                 | [EnvDTE.Command.Bindings](https://learn.microsoft.com/en-us/dotnet/api/envdte.command.bindings?view=visualstudiosdk-2022) 提供 VS 和其他扩展公开的绑定。加载扩展后点击“刷新”。 |
+| VS 键盘方案                                                                              | 按 VS 主版本读取默认方案和 8 套附加方案。核对 IDE 目录中 .vsk 文件的哈希，对新文件或变更的已知格式解析差异。VS 附带的 Visual Assist、ReSharper 同名方案与厂商扩展的方案分开列出。 |
+| [ReSharper](https://www.jetbrains.com/help/resharper/Reference__Keyboard_Shortcuts.html) | 从官方对照表提取 Visual Studio、IntelliJ IDEA 两套快照，共 202 条映射。                                                                                                         |
+| [CodeMaid](https://github.com/codecadwallader/codemaid/blob/dev/CodeMaid/CodeMaid.vsct)  | 从 VSCT 提取 27 条默认映射，通过命令组 GUID 和编号匹配本机命令。                                                                                                               |
+| [Visual Assist](https://www.wholetomato.com/learn/keyboardshortcuts)                     | 目前提取两项已核对命令 ID 的导航键，Alt+G 和 Shift+Alt+O。                                                                                                                     |
+| 自定义方案                                                                               | “导入方案”读取 .vssettings 的继承、移除与新增条目。只补充候选，不执行 VS 设置导入。                                                                                              |
 
 **使用边界**　扩展可能有自己的快捷键系统，例如 [CodeRush 的上下文快捷键](https://docs.devexpress.com/CodeRushForRoslyn/117588/configuration-options/shortcut-settings) 和 [VsVim 的按键处理](https://github.com/VsVim/VsVim/wiki/Troubleshooting-the-Keyboard)。KeyAtlas 可读取暴露给 VS 的部分，暂未解析这两者的内部配置。VSK 二进制格式可能随 VS 版本变化，无法识别时会提示并保留已有快照。扩展自行拦截按键、当前编辑器上下文及操作系统保留按键，都可能影响实际执行。录入框支持常见组合键、功能键和两段快捷键，保留 Tab 导航、Esc 取消，不支持 Windows 键。若受影响命令含无法安全回写的本地化键名，工作台会在写入前停止，请改用右上角的 VS 键盘设置。
 
@@ -83,13 +86,13 @@ pwsh -File .\build\Build.ps1 -VisualStudio 2026
 
 发行包优先使用 VS 2022 17.14 工具链。输出为 `artifacts/Release/KeyAtlas-<版本号>.vsix`，文件名中的版本号取自包内清单。在 VS 中打开 [KeyAtlas.slnx](KeyAtlas.slnx)，使用 Debug 配置调试独立 Exp 实例。
 
-| 目录 | 职责 |
-| --- | --- |
-| [src/KeyAtlas](src/KeyAtlas) | VSIX 入口、工具菜单、DTE 适配及 WPF 工作台 |
-| [src/KeyAtlas.Core](src/KeyAtlas.Core) | 候选索引、绑定计划、恢复逻辑和 dotnetCampus.SourceLocalizations 双语资源 |
-| [tests/KeyAtlas.Tests](tests/KeyAtlas.Tests) | 独立 MSTest 测试，不写入 VS 快捷键 |
-| [assets](assets) | 方案快照、应用图标、界面截图 |
-| [build](build) | 构建、校验、图标导出和索引更新脚本 |
+| 目录                                         | 职责                                                                   |
+|----------------------------------------------|------------------------------------------------------------------------|
+| [src/KeyAtlas](src/KeyAtlas)                 | VSIX 入口、工具菜单、DTE 适配及 WPF 工作台                               |
+| [src/KeyAtlas.Core](src/KeyAtlas.Core)       | 候选索引、绑定计划、恢复逻辑和 dotnetCampus.SourceLocalizations 双语资源 |
+| [tests/KeyAtlas.Tests](tests/KeyAtlas.Tests) | 独立 MSTest 测试，不写入 VS 快捷键                                      |
+| [assets](assets)                             | 方案快照、应用图标、界面截图                                             |
+| [build](build)                               | 构建、校验、图标导出和索引更新脚本                                       |
 
 ### 更新方案数据
 
