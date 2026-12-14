@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011"
+                 xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+  <Metadata>
+    <Identity Id="VisualStudioShortcutsTool.5ecc45b6-628a-4dde-b6bc-55c444a77340" Version="1.2.0" Language="en-US" Publisher="KeyAtlas" />
+    <DisplayName>KeyAtlas – Shortcut Explorer</DisplayName>
+    <Description xml:space="preserve">Press a shortcut to discover Visual Studio and extension commands, compare schemes and replace conflicting bindings. 按键反查、跨方案推荐与快捷键改绑。</Description>
+    <Icon>KeyAtlas.png</Icon>
+    <Tags>keyboard, shortcuts, 快捷键, keybindings</Tags>
+  </Metadata>
+  <Installation>
+    <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[17.14,)">
+      <ProductArchitecture>amd64</ProductArchitecture>
+    </InstallationTarget>
+  </Installation>
+  <Dependencies>
+    <Dependency Id="Microsoft.Framework.NDP" DisplayName=".NET Framework" Version="[4.8,)" />
+  </Dependencies>
+  <Prerequisites>
+    <Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" Version="[17.14,)" DisplayName="Visual Studio Core Editor" />
+  </Prerequisites>
+  <Assets>
+    <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="Project" d:ProjectName="%CurrentProject%" Path="|%CurrentProject%;PkgdefProjectOutputGroup|" />
+  </Assets>
+</PackageManifest>

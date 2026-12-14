@@ -1,0 +1,1343 @@
+# VS 17 / 17.14.36408.4 built by: d17.14
+!Default
+!ReSharper (Visual Studio)	08AC01183342862F9B4DEA9D309281492E6EFAD85966625A44A31F697818807B
+!Visual Assist (Visual Studio)	7D3C9C7A490B7D202454B199D7E203965E7766F89667F44F9FDE836A65290370
+!Visual Basic 6	55C1A0FF8EC5258A185D7FC8D9BACA4954C0DE37FFF850DBB702578B9126F191
+!Visual C# 2005	BDBFB5C900CEF8F709DDC094A8A6C765432FB6425AEFBF6A9BF4D98E92ECE249
+!Visual C++ 2	AE332689112702EBDEDD899524B4CFBCA78DEB05681183AEDD80911913A49B57
+!Visual C++ 6	6CB05C90DD4D132A0E8FD2D86B9F8B9E0C9851D99BC92EC0F413E67A2FB1A879
+!Visual Studio 6	1A28369B58DA9B5F64CEFE41F4FCF293B38BF16E3E4EB67CEC4012B805992529
+!Visual Studio Code	013CBFC0C71C0D96BE9C6E59FA75E21FAAAB5593544786D5D98A84C34455FB07
+显示上一个视图	Ctrl+PgUp	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+显示下一个视图	Ctrl+PgDn	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+资源.Audio	Ctrl+4	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+资源.Files	Ctrl+5	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+资源.Icons	Ctrl+3	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+资源.Images	Ctrl+2	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+资源.Other	Ctrl+6	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+资源.Strings	Ctrl+1	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+AddQuickFile	Shift+F2	Global	0,1,2,4,5,7,8
+Ask.Copilot	Alt+/	Text Editor	0,1,2,3,4,5,6,7,8
+Build.BuildSelection	Ctrl+B	Global	0,1,2,3,4,6,8
+Build.BuildSelection	Shift+F6	Global	4
+Build.BuildSolution	Ctrl+Shift+B	Global	0,1,2,3,4,5,6,7,8
+Build.BuildSolution	F6	Global	4
+Build.BuildSolution	F7	Global	6
+Build.BuildSolution	Shift+F8	Global	5
+Build.Cancel	Ctrl+Break	Global	0,1,2,4,5,6,8
+Build.Compile	Ctrl+F7	Global	0,1,2,4,6,7,8
+Build.Compile	Ctrl+F8	Global	5
+Build.RebuildSolution	Alt+F8	Global	5
+Build.RebuildSolution	Ctrl+Alt+F7	Global	6
+Build.RunCodeAnalysisonFile	Ctrl+Shift+Alt+F7	Global	0,1,2,3,4,5,6,7,8
+Build.RunCodeAnalysisonSolution	Alt+F11	Global	0,1,2,3,4,5,6,7,8
+ClassViewContextMenus.ClassViewMultiselectProjectreferencesItems.Properties	Alt+Enter	Global	0,1,2,3,4,7,8
+CodeReview.AddComment	Ctrl+Shift+K	差异查看器	0,1,2,3,4,5,6,7,8
+Comments.CloseCommentToolbar	Ctrl+Shift+F1	Text Editor	0,2,3,4,5,6,7,8
+Comments.NextComment	Ctrl+Alt+F8	Text Editor	0,1,2,3,4,5,6,7,8
+Comments.NextFile	Ctrl+Alt+F6	Text Editor	0,1,2,3,4,5,6,7,8
+Comments.PreviousComment	Ctrl+Shift+Alt+F8	Text Editor	0,1,2,3,4,5,6,7,8
+Comments.PreviousFile	Ctrl+Shift+Alt+F6	Text Editor	0,1,2,3,4,5,6,7,8
+CommitAllEdits	Shift+Alt+U	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+CommitAllEdits	Shift+Alt+U	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+ContinueCopilotsummaryconversationinchat	Ctrl+M, Ctrl+K	Text Editor	0,1,2,3,4,6,8
+CopyMacroExpansion	Ctrl+M, Ctrl+C	Text Editor	0,1,2,3,4,6,8
+Debug.ApplyCodeChanges	Alt+F10	Global	0,1,2,4,5,6,7,8
+Debug.AttachtoProcess	Ctrl+Alt+P	Global	0,1,2,3,4,5,6,7,8
+Debug.AttachtoProcess	Ctrl+Shift+R	Global	7
+Debug.Autos	Ctrl+Alt+V, A	Global	0,1,2,3,4,5,6,7,8
+Debug.Autos	Ctrl+D, A	Global	4
+Debug.Autos	Ctrl+D, Ctrl+A	Global	4
+Debug.BreakAll	Ctrl+Alt+Break	Global	0,1,2,4,5,6,7,8
+Debug.BreakAll	Ctrl+Break	Global	3,7
+Debug.Breakpointgroup	Ctrl+G	断点窗口	0,1,2,3,4,5,6,7,8
+Debug.Breakpoints	Alt+F9	Global	6
+Debug.Breakpoints	Ctrl+Alt+B	Global	0,1,2,3,4,5,6,8
+Debug.Breakpoints	Ctrl+B	Global	5,7
+Debug.Breakpoints	Ctrl+D, B	Global	4
+Debug.Breakpoints	Ctrl+D, Ctrl+B	Global	4
+Debug.CallStack	Alt+6	Global	5
+Debug.CallStack	Alt+7	Global	6
+Debug.CallStack	Ctrl+Alt+C	Global	0,1,2,3,4,5,6,7,8
+Debug.CallStack	Ctrl+D, C	Global	4
+Debug.CallStack	Ctrl+D, Ctrl+C	Global	4
+Debug.CallStack	Ctrl+K	Global	5
+Debug.CallStack	Ctrl+K	Text Editor	5
+Debug.CallStack	Ctrl+L	Global	3
+Debug.DeleteAllBreakpoints	Ctrl+Shift+F9	Global	0,1,2,3,4,6,7,8
+Debug.DiagnosticAnalysis	Ctrl+Shift+Alt+D	Global	0,1,2,3,4,5,6,8
+Debug.DiagnosticsHub.Launch	Alt+F2	Global	0,1,2,4,5,6,7,8
+Debug.DiagnosticsHub.Relaunch	Shift+Alt+F2	Global	0,1,2,3,4,5,6,7,8
+Debug.DiagnosticsHub.StopCollection	Ctrl+Shift+F2	Global	0,1,2,4,5,7,8
+Debug.DiagnosticTools.Show	Ctrl+Alt+F2	Global	0,1,2,3,4,5,6,7,8
+Debug.Disassembly	Alt+7	Global	5
+Debug.Disassembly	Alt+8	Global	6
+Debug.Disassembly	Ctrl+Alt+D	Global	0,2,4,5,7,8
+Debug.EnableBreakpoint	Ctrl+F9	Global	0,1,2,4,5,6,7,8
+Debug.ExceptionSettings	Ctrl+Alt+E	Global	0,1,2,3,4,5,6,7,8
+Debug.FunctionBreakpoint	Ctrl+K, B	Global	0,1,2,3,4,6,7,8
+Debug.GoToDisassembly	Ctrl+K, G	Global	0,1,2,3,4,6,7,8
+Debug.Graphics.StartGraphicsDebugging	Alt+F5	Global	0,1,2,3,4,6,7,8
+Debug.Immediate	Ctrl+Alt+I	Global	0,1,2,3,4,5,6,7,8
+Debug.Immediate	Ctrl+D, Ctrl+I	Global	4
+Debug.Immediate	Ctrl+D, I	Global	4
+Debug.Immediate	Ctrl+G	Global	3
+Debug.Locals	Alt+3	Global	5
+Debug.Locals	Alt+4	Global	6
+Debug.Locals	Ctrl+Alt+L	Global	7
+Debug.Locals	Ctrl+Alt+V, L	Global	0,1,2,3,4,5,6,7,8
+Debug.Locals	Ctrl+D, Ctrl+L	Global	4
+Debug.Locals	Ctrl+D, L	Global	4
+Debug.Locals	Ctrl+Shift+D	Global	8
+Debug.Memory1	Alt+5	Global	5
+Debug.Memory1	Alt+6	Global	6
+Debug.Memory1	Ctrl+Alt+M, 1	Global	0,1,2,3,4,5,6,7,8
+Debug.Memory1	Ctrl+D, Ctrl+Y	Global	4
+Debug.Memory1	Ctrl+D, Y	Global	4
+Debug.Memory2	Ctrl+Alt+M, 2	Global	0,1,2,3,4,5,6,7,8
+Debug.Memory3	Ctrl+Alt+M, 3	Global	0,1,2,3,4,5,6,7,8
+Debug.Memory4	Ctrl+Alt+M, 4	Global	0,1,2,3,4,5,6,7,8
+Debug.Modules	Ctrl+Alt+U	Global	0,2,3,4,5,6,7,8
+Debug.Modules	Ctrl+D, Ctrl+M	Global	4
+Debug.Modules	Ctrl+D, M	Global	4
+Debug.ParallelStacks	Ctrl+Alt+D, Ctrl+Alt+S	Global	3
+Debug.ParallelStacks	Ctrl+Alt+D, S	Global	3
+Debug.ParallelStacks	Ctrl+D, Ctrl+S	Global	4
+Debug.ParallelStacks	Ctrl+D, S	Global	4
+Debug.ParallelStacks	Ctrl+Shift+D, Ctrl+Shift+S	Global	6
+Debug.ParallelStacks	Ctrl+Shift+D, S	Global	0,1,2,3,4,5,6
+Debug.ParallelWatch1	Ctrl+Shift+D, 1	Global	0,1,2,3,4,5,6
+Debug.ParallelWatch2	Ctrl+Shift+D, 2	Global	0,1,2,3,4,5,6
+Debug.ParallelWatch3	Ctrl+Shift+D, 3	Global	0,1,2,3,4,5,6
+Debug.ParallelWatch4	Ctrl+Shift+D, 4	Global	0,1,2,3,4,5,6
+Debug.Processes	Ctrl+Alt+Z	Global	0,1,2,3,4,5,6,7,8
+Debug.Processes	Ctrl+D, Ctrl+P	Global	4
+Debug.Processes	Ctrl+D, P	Global	4
+Debug.Processes	Ctrl+Shift+Alt+P	Global	6
+Debug.QuickWatch	Ctrl+Alt+Q	Global	0,1,2,3,4,5,6,7,8
+Debug.QuickWatch	Ctrl+D, Ctrl+Q	Global	4
+Debug.QuickWatch	Ctrl+D, Q	Global	4
+Debug.QuickWatch	Shift+F9	Global	0,1,2,3,4,5,6,7,8
+Debug.ReattachtoProcess	Shift+Alt+P	Global	0,1,2,3,4,5,6,7,8
+Debug.Registers	Alt+4	Global	5
+Debug.Registers	Alt+5	Global	6
+Debug.Registers	Ctrl+Alt+G	Global	0,1,2,4,5,6,7,8
+Debug.Registers	Ctrl+D, Ctrl+R	Global	4
+Debug.Registers	Ctrl+D, R	Global	4
+Debug.Restart	Ctrl+Shift+F5	Global	0,1,2,3,4,5,6,7,8
+Debug.Restart	Shift+F5	Global	3,5
+Debug.ReverseContinue	Ctrl+R, F5	Global	0,1,2,4,6,7,8
+Debug.RunToCursor	Ctrl+F10	Global	0,1,2,3,4,5,6,7,8
+Debug.RunToCursor	Ctrl+F8	Global	3
+Debug.RunToCursor	F7	Global	5
+Debug.SetNextStatement	Ctrl+F9	Global	3
+Debug.SetNextStatement	Ctrl+Shift+F10	Global	0,1,2,3,4,5,6,7,8
+Debug.SetNextStatement	Ctrl+Shift+F7	Global	5
+Debug.ShowNextStatement	Alt+数字键 *	Global	0,1,2,4,5,6,7,8
+Debug.Start	F5	Global	0,1,2,3,4,5,6,7,8
+Debug.StartWithoutDebugging	Ctrl+F5	Global	0,1,2,3,4,5,6,7,8
+Debug.StepBackInto	Ctrl+R, F11	Global	0,1,2,4,6,7,8
+Debug.StepBackOut	Ctrl+R, Shift+F11	Global	0,1,2,4,6,7,8
+Debug.StepBackOver	Ctrl+R, F10	Global	0,1,2,4,6,7,8
+Debug.StepInto	F11	Global	0,1,2,3,4,6,7,8
+Debug.StepInto	F8	Global	3,5
+Debug.StepIntoCurrentProcess	Ctrl+Alt+F11	Global	0,1,2,3,4,6,7,8
+Debug.StepOut	Ctrl+Shift+F8	Global	3
+Debug.StepOut	Shift+F11	Global	0,1,2,3,4,6,7,8
+Debug.StepOut	Shift+F7	Global	5
+Debug.StepOutCurrentProcess	Ctrl+Shift+Alt+F11	Global	0,1,2,3,4,5,6,7,8
+Debug.StepOver	F10	Global	0,1,2,3,4,5,6,7,8
+Debug.StepOver	Shift+F8	Global	3
+Debug.StepOverCurrentProcess	Ctrl+Alt+F10	Global	0,1,2,3,4,5,6,7,8
+Debug.StopDebugging	Alt+F5	Global	5
+Debug.StopDebugging	Ctrl+Alt+Break	Global	3
+Debug.StopDebugging	Shift+F5	Global	0,1,2,4,6,7,8
+Debug.Tasks	Ctrl+Shift+Alt+D, Ctrl+Shift+Alt+K	Global	7
+Debug.Tasks	Ctrl+Shift+Alt+D, K	Global	7
+Debug.Tasks	Ctrl+Shift+D, K	Global	0,1,2,3,4,5,6
+Debug.Threads	Ctrl+Alt+H	Global	0,1,2,3,4,5,6,7,8
+Debug.Threads	Ctrl+D, Ctrl+T	Global	4
+Debug.Threads	Ctrl+D, T	Global	4
+Debug.ToggleBreakpoint	Ctrl+Shift+F9	Global	5
+Debug.ToggleBreakpoint	F9	Global	0,1,2,3,4,5,6,7,8
+Debug.ToggleDisassembly	Ctrl+D, Ctrl+D	Global	4
+Debug.ToggleDisassembly	Ctrl+D, D	Global	4
+Debug.ToggleDisassembly	Ctrl+F11	Global	0,1,2,4,6,7,8
+Debug.ToggleDisassembly	Ctrl+F7	Global	5
+Debug.Watch1	Ctrl+Alt+W, 1	Global	0,1,2,3,4,6,7,8
+Debug.Watch1	Ctrl+D, Ctrl+W	Global	4
+Debug.Watch1	Ctrl+D, W	Global	4
+Debug.Watch2	Ctrl+Alt+W, 2	Global	0,1,2,3,4,6,7,8
+Debug.Watch3	Ctrl+Alt+W, 3	Global	0,1,2,3,4,6,7,8
+Debug.Watch4	Ctrl+Alt+W, 4	Global	0,1,2,3,4,6,7,8
+DebuggerContextMenus.BreakpointsWindow.Delete	Alt+F9, D	Global	0,1,2,3,4,5,7,8
+DebuggerContextMenus.BreakpointsWindow.GoToDisassembly	Alt+F9, A	Global	0,1,2,3,4,5,7,8
+DebuggerContextMenus.BreakpointsWindow.GoToSourceCode	Alt+F9, S	Global	0,1,2,3,4,5,7,8
+Design.FitAll	Ctrl+0	XAML Designer	0,1,2,3,4,5,6,7,8
+Design.RefreshPage	Ctrl+R	XAML Designer	0,1,2,3,4,5,6,7,8
+Design.RunProjectCode	Ctrl+F9	XAML Designer	0,1,2,3,4,5,6,7,8
+Design.ShowHandles	F9	XAML Designer	0,1,2,3,4,5,6,7,8
+Design.ZoomIn	Ctrl+Alt+=	XAML Designer	0,1,2,3,4,5,6,7,8
+Design.ZoomOut	Ctrl+Alt+-	XAML Designer	0,1,2,3,4,5,6,7,8
+Edit.编辑单元格	F2	设置设计器	0,1,2,3,4,5,6,7,8
+Edit.编辑单元格	F2	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+Edit.编辑单元格	F2	资源浏览器	0,1,2,3,4,5,6,7,8
+Edit.删除行	Ctrl+Del	设置设计器	0,1,2,3,4,5,6,7,8
+Edit.删除行	Ctrl+Del	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+Edit.Apply	Ctrl+Alt+.	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.BreakLine	Enter	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.BreakLine	Enter	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.BreakLine	Shift+Enter	Text Editor	3
+Edit.BriefBrowse	Alt+G	Global	6
+Edit.CharLeft	左箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.CharLeft	左箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.CharLeftExtend	Shift+左箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.CharLeftExtend	Shift+左箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.CharLeftExtendColumn	Ctrl+Alt+左箭头	Text Editor	8
+Edit.CharLeftExtendColumn	Ctrl+Shift+Alt+左箭头	Text Editor	8
+Edit.CharLeftExtendColumn	Shift+Alt+左箭头	Text Editor	0,1,2,3,4,5,6,7
+Edit.CharRight	右箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.CharRight	右箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.CharRightExtend	Shift+右箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.CharRightExtend	Shift+右箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.CharRightExtendColumn	Ctrl+Alt+右箭头	Text Editor	8
+Edit.CharRightExtendColumn	Ctrl+Shift+Alt+右箭头	Text Editor	8
+Edit.CharRightExtendColumn	Shift+Alt+右箭头	Text Editor	0,1,2,3,4,5,6,7
+Edit.CheckMnemonics	Ctrl+M	VC 对话框编辑器	5
+Edit.ClearAll	Ctrl+Alt+C	未知的编辑器	0,1,2,3,4,5,6,7,8
+Edit.ClearBookmarks	Ctrl+B, C	Text Editor	4
+Edit.ClearBookmarks	Ctrl+B, Ctrl+C	Text Editor	4
+Edit.ClearBookmarks	Ctrl+K, Ctrl+L	Text Editor	0,1,2,3,6,7,8
+Edit.ClearBookmarks	Ctrl+Shift+F2	Global	6
+Edit.CollapseAllOutlining	Ctrl+K, Ctrl+0	Text Editor	8
+Edit.CollapseAllOutlining	Ctrl+M, Ctrl+A	Text Editor	0,1,2,3,4,6,8
+Edit.CollapseCurrentRegion	Ctrl+M, Ctrl+S	Text Editor	0,1,2,3,4,6,8
+Edit.CollapseCurrentRegion	Ctrl+Shift+[	Text Editor	8
+Edit.CollapseTag	Ctrl+M, Ctrl+T	Text Editor	0,1,2,3,4,6,8
+Edit.CollapsetoDefinitions	Ctrl+M, Ctrl+O	Text Editor	0,1,2,3,4,6,8
+Edit.CollapsetoDefinitions	Ctrl+M, O	Text Editor	4
+Edit.CommentSelection	Ctrl+E, C	Text Editor	4
+Edit.CommentSelection	Ctrl+E, Ctrl+C	Text Editor	4
+Edit.CommentSelection	Ctrl+K, Ctrl+C	Text Editor	0,1,2,3,4,6,7,8
+Edit.CompleteWord	Alt+右箭头	Text Editor	0,1,3,4,5,6,7
+Edit.CompleteWord	Ctrl+空格键	Text Editor	0,2,3,4,5,6,7,8
+Edit.CompleteWord	Ctrl+Enter	Text Editor	1
+Edit.CompleteWord	Ctrl+K, Ctrl+W	Text Editor	4
+Edit.CompleteWord	Ctrl+K, W	Text Editor	4
+Edit.ContractSelection	Ctrl+Alt+左箭头	Text Editor	1
+Edit.ContractSelection	Shift+Alt+-	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ContractSelection	Shift+Alt+左箭头	Text Editor	8
+Edit.Copy	Ctrl+C	Global	0,1,2,3,4,5,6,7,8
+Edit.Copy	Ctrl+Ins	Global	0,1,2,3,4,5,6,7,8
+Edit.CopyParameterTip	Ctrl+Shift+Alt+C	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.CreateCopyofWorkItem	Shift+Alt+C	工作项编辑器	0,1,2,3,4,5,6,7,8
+Edit.CreateCopyofWorkItem	Shift+Alt+C	工作项查询视图	0,1,2,3,4,5,6,7,8
+Edit.CreateCopyofWorkItem	Shift+Alt+C	工作项结果视图	0,1,2,3,4,5,6,7,8
+Edit.Cut	Ctrl+Alt+W	Global	5
+Edit.Cut	Ctrl+X	Global	0,1,2,3,4,5,6,7,8
+Edit.Cut	Shift+Del	Global	0,1,2,3,4,5,6,7,8
+Edit.CycleClipboardRing	Ctrl+Shift+Ins	Global	3
+Edit.CycleClipboardRing	Ctrl+Shift+V	Global	3
+Edit.DecreaseLineIndent	Ctrl+[	Text Editor	8
+Edit.Delete	Del	团队资源管理器	0,1,2,3,4,5,6,7,8
+Edit.Delete	Del	Global	0,1,2,3,4,5,6,7,8
+Edit.DeleteBackwards	Backsapce	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.DeleteBackwards	Shift+Backsapce	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.DeleteHorizontalWhiteSpace	Ctrl+E, \	Text Editor	4
+Edit.DeleteHorizontalWhiteSpace	Ctrl+E, Ctrl+\	Text Editor	4
+Edit.DeleteHorizontalWhiteSpace	Ctrl+K, Ctrl+\	Text Editor	0,1,2,3,4,6,7,8
+Edit.DocumentEnd	Ctrl+End	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.DocumentEnd	End	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.DocumentEndExtend	Ctrl+Shift+End	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.DocumentEndExtend	Shift+End	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.DocumentStart	Ctrl+Home	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.DocumentStart	Home	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.DocumentStartExtend	Ctrl+Shift+Home	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.DocumentStartExtend	Shift+Home	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.Duplicate	Ctrl+D	资源浏览器	0,1,2,3,4,5,6,7,8
+Edit.Duplicate	Ctrl+D	Text Editor	0,1,2,3,5,6,7
+Edit.Duplicate	Ctrl+E, Ctrl+V	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.Duplicate	Ctrl+E, V	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.EditTemplateInstantiation	Ctrl+Shift+Alt+T	Global	0,1,2,3,4,5,6,7,8
+Edit.EnableBookmark	Ctrl+B, Ctrl+E	Text Editor	4
+Edit.EnableBookmark	Ctrl+B, E	Text Editor	4
+Edit.ExpandAllOutlining	Ctrl+K, Ctrl+J	Text Editor	8
+Edit.ExpandAllOutlining	Ctrl+M, Ctrl+X	Text Editor	0,1,2,3,4,6,8
+Edit.ExpandCurrentRegion	Ctrl+M, Ctrl+E	Text Editor	0,1,2,3,4,6,8
+Edit.ExpandCurrentRegion	Ctrl+Shift+]	Text Editor	8
+Edit.ExpandSelection	Ctrl+Alt+右箭头	Text Editor	1
+Edit.ExpandSelection	Shift+Alt+=	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ExpandSelection	Shift+Alt+右箭头	Text Editor	8
+Edit.ExpandSelectiontoContainingBlock	Ctrl+Shift+[	Text Editor	1
+Edit.ExpandSelectiontoContainingBlock	Shift+Alt+]	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ExpandSelectionToEntireLine	Shift+Alt+E	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.Find	Alt+F3	Global	5
+Edit.Find	Alt+K	Global	2
+Edit.Find	Ctrl+F	Global	0,1,2,3,4,6,7,8
+Edit.FindAllReferences	Alt+F2	Global	3
+Edit.FindAllReferences	Ctrl+K, Ctrl+R	Global	4
+Edit.FindAllReferences	Ctrl+K, R	Global	4
+Edit.FindAllReferences	Ctrl+Shift+Alt+F12	Text Editor	1
+Edit.FindAllReferences	Shift+Alt+F	Text Editor	2
+Edit.FindAllReferences	Shift+Alt+F12	Text Editor	1
+Edit.FindAllReferences	Shift+F12	Global	0,1,2,4,8
+Edit.FindinFiles	Ctrl+Shift+F	Global	0,1,2,3,4,5,6,8
+Edit.FindNext	F3	Global	0,1,2,3,4,5,6,7,8
+Edit.FindNextSelected	Ctrl+F3	Global	0,1,2,3,4,5,6,7,8
+Edit.FindPrevious	Shift+F3	Global	0,1,2,3,4,5,6,7,8
+Edit.FindPreviousSelected	Ctrl+Shift+F3	Global	0,1,2,3,4,5,6,7,8
+Edit.FindSymbol	Alt+F12	Global	3
+Edit.FindSymbol	Ctrl+Alt+F11	Global	5
+Edit.FindSymbol	Ctrl+F11	Global	5
+Edit.FindSymbol	Ctrl+Shift+Y	Global	6
+Edit.FormatDocument	Ctrl+Alt+Enter	Global	1
+Edit.FormatDocument	Ctrl+Alt+S	Global	1
+Edit.FormatDocument	Ctrl+E, Ctrl+C	Global	1
+Edit.FormatDocument	Ctrl+E, Ctrl+D	Text Editor	4
+Edit.FormatDocument	Ctrl+E, Ctrl+F	Global	1
+Edit.FormatDocument	Ctrl+E, D	Text Editor	4
+Edit.FormatDocument	Ctrl+K, Ctrl+D	Text Editor	0,1,2,3,4,6,7,8
+Edit.FormatDocument	Shift+Alt+F	Text Editor	8
+Edit.FormatSelection	Alt+F8	Global	6
+Edit.FormatSelection	Alt+F8	Text Editor	7
+Edit.FormatSelection	Ctrl+Alt+I	Text Editor	5
+Edit.FormatSelection	Ctrl+E, Ctrl+F	Text Editor	4
+Edit.FormatSelection	Ctrl+E, F	Text Editor	4
+Edit.FormatSelection	Ctrl+K, Ctrl+F	Text Editor	0,1,2,3,4,6,7,8
+Edit.FormatSelection	Ctrl+Shift+F	Text Editor	5
+Edit.GoTo	Ctrl+G	Global	0,1,2,4,5,6,7,8
+Edit.GoToBase	Alt+Home	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.GotoBrace	Ctrl+]	Text Editor	0,1,2,4,5,6,7
+Edit.GotoBrace	Ctrl+M	Text Editor	5
+Edit.GotoBrace	Ctrl+Shift+\	Text Editor	8
+Edit.GotoBraceExtend	Ctrl+Shift+]	Text Editor	0,1,2,4,5,6,7
+Edit.GotoBraceExtend	Ctrl+Shift+M	Text Editor	5
+Edit.GoToDeclaration	Ctrl+Alt+F12	Global	6
+Edit.GoToDeclaration	Ctrl+F12	Global	0,2,3,4,6,7,8
+Edit.GoToDefinition	Alt+F1	Global	5
+Edit.GoToDefinition	F11	Global	5
+Edit.GoToDefinition	F12	Global	0,1,2,3,4,6,8
+Edit.GoToDefinition	Shift+F2	Global	3
+Edit.GoToFile	Ctrl+1, Ctrl+F	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToFile	Ctrl+1, F	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToFile	Ctrl+P	Global	8
+Edit.GoToFile	Ctrl+Shift+T	Global	0,1,2,3,4,5,6,7
+Edit.GoToFile	Shift+Alt+O	Global	2
+Edit.GoToFindCombo	Alt+A	Global	5
+Edit.GoToFindCombo	Ctrl+/	Global	4
+Edit.GoToFindCombo	Ctrl+D	Global	0,1,2,5,6,8
+Edit.GoToFindCombo	Ctrl+F	Global	5
+Edit.GoToFindCombo	Ctrl+Shift+F	Global	7
+Edit.GoToImplementation	Alt+End	Text Editor	1
+Edit.GoToImplementation	Ctrl+F12	带编码功能的 C# 编辑器	0,1,2,3,4,5,6,7,8
+Edit.GoToImplementation	Ctrl+F12	带编码功能的 Visual Basic 编辑器	0,1,2,3,4,5,6,7,8
+Edit.GoToImplementation	Ctrl+F12	C# 编辑器	0,1,2,3,4,5,6,7,8
+Edit.GoToImplementation	Ctrl+F12	Text Editor	1
+Edit.GoToImplementation	Ctrl+F12	Visual Basic 编辑器	0,1,2,3,4,5,6,7,8
+Edit.GoToImplementation	Ctrl+Shift+Alt+B	Text Editor	1
+Edit.GoToLastEditLocation	Ctrl+Shift+Backsapce	Global	0,2,3,4,5,6,7,8
+Edit.GoToMember	Alt+\	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToMember	Ctrl+1, Ctrl+M	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToMember	Ctrl+1, M	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToMember	Ctrl+Shift+O	Global	8
+Edit.GoToNextIssueinFile	Alt+PgDn	Text Editor	0,1,2,3,4,5,6,7
+Edit.GoToNextLocation	Ctrl+Alt+下箭头	Global	1
+Edit.GoToNextLocation	F12	Global	7
+Edit.GoToNextLocation	F4	Global	5,6
+Edit.GoToNextLocation	F8	Global	0,1,2,4,6,7
+Edit.GoToPreviousIssueinFile	Alt+PgUp	Text Editor	0,1,2,3,4,5,6,7
+Edit.GoToPrevLocation	Ctrl+Alt+上箭头	Global	1
+Edit.GoToPrevLocation	Shift+F12	Global	7
+Edit.GoToPrevLocation	Shift+F4	Global	5,6
+Edit.GoToPrevLocation	Shift+F8	Global	0,1,2,4,6,7
+Edit.GoToRecentFile	Ctrl+,	Global	1
+Edit.GoToRecentFile	Ctrl+1, Ctrl+R	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToRecentFile	Ctrl+1, R	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToReference	Shift+Alt+F11	Global	5
+Edit.GoToReference	Shift+F11	Global	5
+Edit.GoToReference	Shift+F12	Global	6
+Edit.GoToReference	Shift+F12	Text Editor	3
+Edit.GoToSymbol	Ctrl+1, Ctrl+S	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToSymbol	Ctrl+1, S	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToSymbol	Ctrl+T	Global	8
+Edit.GoToSymbol	Shift+Alt+S	Global	2
+Edit.GoToSymbol	Shift+Alt+T	Global	1
+Edit.GoToText	Shift+Alt+F	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToType	Ctrl+1, Ctrl+T	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToType	Ctrl+1, T	Global	0,1,2,3,4,5,6,7,8
+Edit.GoToTypeDefinition	Ctrl+K, Ctrl+Shift+T	Global	0,1,2,3,4,6,7,8
+Edit.HideSelection	Ctrl+M, Ctrl+H	Text Editor	0,1,2,3,4,6,8
+Edit.IncreaseLineIndent	Ctrl+]	Text Editor	8
+Edit.IncrementalSearch	Alt+I	Text Editor	3
+Edit.IncrementalSearch	Ctrl+I	Text Editor	0,1,2,4,5,6,8
+Edit.Indent	Shift+Alt+右箭头	工作项查询视图	0,1,2,3,4,5,6,7,8
+Edit.Indent	Shift+Alt+右箭头	工作项结果视图	0,1,2,3,4,5,6,7,8
+Edit.InsertCaretsatAllMatching	Ctrl+F2	Text Editor	8
+Edit.InsertCaretsatAllMatching	Ctrl+Shift+L	Text Editor	8
+Edit.InsertCaretsatAllMatching	Shift+Alt+;	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.InsertNextMatchingCaret	Ctrl+D	Text Editor	8
+Edit.InsertNextMatchingCaret	Shift+Alt+.	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.InsertSnippet	Alt+Ins	Text Editor	1
+Edit.InsertSnippet	Ctrl+E, Ctrl+L	Text Editor	1
+Edit.InsertSnippet	Ctrl+K, Ctrl+X	Global	0,1,2,3,4,6,7,8
+Edit.InsertSnippet	Ctrl+K, X	Global	4
+Edit.InsertTab	选项卡	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.InsertTab	选项卡	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.JoinLines	Shift+Alt+L, Shift+Alt+J	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineCut	Ctrl+L	Text Editor	0,1,2,4,5,6,7
+Edit.LineCut	Ctrl+M	Text Editor	7
+Edit.LineCut	Ctrl+Y	Text Editor	3,5
+Edit.LineCut	Shift+Alt+L	Global	6
+Edit.LineDelete	Ctrl+L	Text Editor	8
+Edit.LineDelete	Ctrl+Shift+K	Text Editor	8
+Edit.LineDelete	Ctrl+Shift+L	Text Editor	0,1,2,4,5,6,7
+Edit.LineDelete	Ctrl+Shift+M	Text Editor	7
+Edit.LineDown	下箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineDown	下箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.LineDownExtend	Shift+上箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.LineDownExtend	Shift+下箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineDownExtendColumn	Ctrl+Alt+下箭头	Text Editor	8
+Edit.LineDownExtendColumn	Ctrl+Shift+Alt+下箭头	Text Editor	8
+Edit.LineDownExtendColumn	Shift+Alt+下箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineEnd	End	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineEndExtend	Shift+End	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineEndExtendColumn	Shift+Alt+End	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineOpenAbove	Ctrl+Enter	Text Editor	0,2,3,4,5,6,7
+Edit.LineOpenAbove	Ctrl+Shift+Enter	Text Editor	8
+Edit.LineOpenBelow	Ctrl+Enter	Text Editor	8
+Edit.LineOpenBelow	Ctrl+Shift+Enter	Text Editor	0,1,2,3,4,5,6,7
+Edit.LineStart	Home	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineStartExtend	Shift+Home	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineStartExtendColumn	Shift+Alt+Home	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineTranspose	Shift+Alt+T	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineUp	上箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineUp	上箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.LineUpExtend	Shift+上箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.LineUpExtend	Shift+下箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.LineUpExtendColumn	Ctrl+Alt+上箭头	Text Editor	8
+Edit.LineUpExtendColumn	Ctrl+Shift+Alt+上箭头	Text Editor	8
+Edit.LineUpExtendColumn	Shift+Alt+上箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ListMembers	Ctrl+空格键	Text Editor	1
+Edit.ListMembers	Ctrl+Alt+空格键	Text Editor	1
+Edit.ListMembers	Ctrl+Alt+T	Global	5,6
+Edit.ListMembers	Ctrl+J	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ListMembers	Ctrl+K, Ctrl+L	Text Editor	4
+Edit.ListMembers	Ctrl+K, L	Text Editor	4
+Edit.ListMembers	Shift+Alt+空格键	Text Editor	1
+Edit.MakeLowercase	Ctrl+U	Text Editor	0,2,3,4,5,6,7,8
+Edit.MakeUppercase	Ctrl+Shift+U	Text Editor	0,1,2,3,4,5,6,7
+Edit.MoveControlDown	下箭头	Global	5
+Edit.MoveControlDown	下箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlDown	Ctrl+下箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.MoveControlDown	Ctrl+下箭头	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Edit.MoveControlDown	Ctrl+下箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlDownGrid	下箭头	Global	0,1,2,3,4,6,7,8
+Edit.MoveControlLeft	左箭头	Global	5
+Edit.MoveControlLeft	左箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlLeft	Ctrl+左箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.MoveControlLeft	Ctrl+左箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlLeftGrid	左箭头	Global	0,1,2,3,4,6,7,8
+Edit.MoveControlRight	右箭头	Global	5
+Edit.MoveControlRight	右箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlRight	Ctrl+右箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.MoveControlRight	Ctrl+右箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlRightGrid	右箭头	Global	0,1,2,3,4,6,7,8
+Edit.MoveControlUp	上箭头	Global	5
+Edit.MoveControlUp	上箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlUp	Ctrl+上箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.MoveControlUp	Ctrl+上箭头	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Edit.MoveControlUp	Ctrl+上箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.MoveControlUpGrid	上箭头	Global	0,1,2,3,4,6,7,8
+Edit.MoveLastCaretDown	Shift+Alt+/	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.MoveSelectedLinesDown	Alt+下箭头	Text Editor	0,2,3,4,5,6,7,8
+Edit.MoveSelectedLinesDown	Ctrl+Shift+Alt+下箭头	Text Editor	1
+Edit.MoveSelectedLinesUp	Alt+上箭头	Text Editor	0,2,3,4,5,6,7,8
+Edit.MoveSelectedLinesUp	Ctrl+Shift+Alt+上箭头	Text Editor	1
+Edit.NavigateTo	Alt+`	Global	1
+Edit.NavigateTo	Ctrl+,	Global	0,2,3,4,5,6,7
+Edit.NavigateTo	Ctrl+T	Global	0,1,2,3,4,6,7
+Edit.NewAccelerator	Ins	VC 快捷键编辑器	0,1,2,3,4,5,6,7,8
+Edit.NewString	Ins	VC 字符串编辑器	0,1,2,3,4,5,6,7,8
+Edit.Next	Ctrl+Alt+,	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.NextBookmark	Ctrl+B, Ctrl+N	Text Editor	4
+Edit.NextBookmark	Ctrl+B, N	Text Editor	4
+Edit.NextBookmark	Ctrl+K, Ctrl+N	Global	0,1,2,3,4,6,7,8
+Edit.NextBookmark	Ctrl+K, N	Text Editor	3
+Edit.NextBookmark	F2	Text Editor	5,6
+Edit.NextBookmarkInFolder	Ctrl+Shift+K, Ctrl+Shift+N	Global	0,1,2,3,5,6,7
+Edit.NextHighlightedReference	Ctrl+Alt+PgUp	Text Editor	1
+Edit.NextHighlightedReference	Ctrl+Shift+下箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.NextKeyTyped	Ctrl+W	VC 快捷键编辑器	0,1,2,3,4,5,6,7,8
+Edit.NextMethod	Alt+下箭头	Text Editor	1
+Edit.NextMethod	Ctrl+下箭头	Text Editor	3
+Edit.NextMethod	Ctrl+PgDn	Text Editor	3
+Edit.NextSubword	Ctrl+Alt+右箭头	Text Editor	0,2,3,4,5,6,7
+Edit.NextSubwordExtend	Ctrl+Shift+Alt+右箭头	Text Editor	0,1,2,4,5,6,7
+Edit.NextSuggestion	Alt+.	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.OpenFile	Ctrl+Shift+G	Global	0,1,2,3,4,5,6,7
+Edit.Outdent	Shift+Alt+左箭头	工作项查询视图	0,1,2,3,4,5,6,7,8
+Edit.Outdent	Shift+Alt+左箭头	工作项结果视图	0,1,2,3,4,5,6,7,8
+Edit.OvertypeMode	Ins	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PageDown	PgDn	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PageDownExtend	Shift+PgDn	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PageUp	PgUp	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PageUpExtend	Shift+PgUp	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ParameterInfo	Ctrl+I	HTML 编辑器源视图	7
+Edit.ParameterInfo	Ctrl+K, Ctrl+P	Text Editor	4
+Edit.ParameterInfo	Ctrl+K, P	Text Editor	4
+Edit.ParameterInfo	Ctrl+Shift+空格键	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ParameterInfo	Ctrl+Shift+I	Text Editor	3,7
+Edit.Paste	Ctrl+V	Global	0,1,2,3,4,5,6,7,8
+Edit.Paste	Shift+Ins	Global	0,1,2,3,4,5,6,7,8
+Edit.PasteParameterTip	Ctrl+Shift+Alt+P	Text Editor	0,1,2,4,5,6,7,8
+Edit.PastewithCopilot	Shift+Alt+V	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PeekBackward	Ctrl+Alt+-	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PeekDefinition	Alt+F12	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PeekDifference	Alt+F8	Text Editor	0,1,2,3,4,5,6,8
+Edit.PeekForward	Ctrl+Alt+=	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.Preview	Ctrl+Alt+/	Text Editor	0,2,3,4,5,6,7,8
+Edit.PreviousBookmark	Ctrl+B, Ctrl+P	Text Editor	4
+Edit.PreviousBookmark	Ctrl+B, P	Text Editor	4
+Edit.PreviousBookmark	Ctrl+K, Ctrl+P	Global	0,1,2,3,4,6,7,8
+Edit.PreviousBookmark	Ctrl+K, P	Text Editor	3
+Edit.PreviousBookmark	Shift+F2	Global	6
+Edit.PreviousBookmark	Shift+F2	Text Editor	5
+Edit.PreviousBookmarkInFolder	Ctrl+Shift+K, Ctrl+Shift+P	Global	0,1,2,3,5,6,7,8
+Edit.PreviousHighlightedReference	Ctrl+Alt+PgDn	Text Editor	1
+Edit.PreviousHighlightedReference	Ctrl+Shift+上箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.PreviousMethod	Alt+上箭头	Text Editor	1
+Edit.PreviousMethod	Ctrl+上箭头	Text Editor	3
+Edit.PreviousMethod	Ctrl+PgUp	Text Editor	3
+Edit.PreviousSubword	Ctrl+Alt+左箭头	Text Editor	0,2,3,4,5,6,7
+Edit.PreviousSubwordExtend	Ctrl+Shift+Alt+左箭头	Text Editor	0,1,2,4,5,6,7
+Edit.PreviousSuggestion	Alt+,	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.QuickFindSymbol	Shift+Alt+F12	Global	0,1,2,3,4,5,6,7,8
+Edit.QuickInfo	Ctrl+I	Text Editor	3,7
+Edit.QuickInfo	Ctrl+K, Ctrl+I	查找所有引用工具窗口	0,1,2,3,4,5,6,7,8
+Edit.QuickInfo	Ctrl+K, Ctrl+I	Text Editor	0,1,2,3,4,6,7,8
+Edit.QuickInfo	Ctrl+K, I	Text Editor	4
+Edit.QuickInfo	Ctrl+Shift+F1	Text Editor	1
+Edit.QuickInfo	Ctrl+T	Global	5
+Edit.Redo	Ctrl+A	Global	5
+Edit.Redo	Ctrl+Shift+Z	Global	0,1,2,3,4,5,6,7,8
+Edit.Redo	Ctrl+Y	Global	0,1,2,4,5,6,7,8
+Edit.Redo	Shift+Alt+Backsapce	Global	0,1,2,3,4,5,6,7,8
+Edit.RefreshWorkItem	F5	工作项编辑器	0,1,2,3,4,5,6,7,8
+Edit.Remove	Del	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+Edit.RemoveLastCaret	Shift+Alt+,	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.Replace	Ctrl+H	Global	0,1,2,3,4,5,6,7,8
+Edit.ReplaceinFiles	Ctrl+Shift+H	Global	0,1,2,3,4,5,6,7,8
+Edit.ReverseIncrementalSearch	Ctrl+Shift+I	Text Editor	0,1,2,4,5,6,8
+Edit.ReverseIncrementalSearch	Shift+Alt+I	Text Editor	3
+Edit.ScrollColumnLeft	Ctrl+左箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.ScrollColumnRight	Ctrl+右箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.ScrollLineDown	Ctrl+下箭头	Text Editor	0,1,2,4,5,6,7,8
+Edit.ScrollLineDown	Ctrl+下箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.ScrollLineUp	Ctrl+上箭头	Text Editor	0,1,2,4,5,6,7,8
+Edit.ScrollLineUp	Ctrl+上箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.ScrollPageDown	Alt+PgDn	Text Editor	8
+Edit.ScrollPageUp	Alt+PgUp	Text Editor	8
+Edit.SelectAll	Ctrl+A	Global	0,1,2,3,4,6,7,8
+Edit.SelectCurrentWord	Ctrl+Shift+W	Global	4
+Edit.SelectCurrentWord	Ctrl+Shift+W	Text Editor	3
+Edit.SelectCurrentWord	Ctrl+W	Text Editor	0,1,2,5,6,7
+Edit.SelectionCancel	Esc	设置设计器	0,1,2,3,4,5,6,7,8
+Edit.SelectionCancel	Esc	受管理资源编辑器(旧版)	0,1,2,3,4,5,6,7,8
+Edit.SelectionCancel	Esc	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.SelectionCancel	Esc	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.SelectNextControl	选项卡	Global	0,1,2,3,4,5,6,7,8
+Edit.SelectPreviousControl	Shift+选项卡	Global	0,1,2,3,4,5,6,7,8
+Edit.SelectTemplateInstantiation	Alt+I	Global	0,1,2,3,4,5,6,7,8
+Edit.SelectToLastGoBack	Ctrl+=	Text Editor	0,1,2,3,4,5,6,7
+Edit.ShowClipboardHistory	Ctrl+Shift+Ins	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ShowClipboardHistory	Ctrl+Shift+V	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ShowCodeLensMenu	Ctrl+K, `	Text Editor	0,1,2,3,4,6,7,8
+Edit.ShowCodeLensMenu	Ctrl+K, Ctrl+`	Text Editor	0,1,2,3,4,6,7,8
+Edit.ShowNavigateMenu	Alt+`	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ShowTileGrid	Enter	Global	0,1,2,3,4,5,6,7,8
+Edit.SizeControlDown	Ctrl+Shift+下箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.SizeControlDown	Ctrl+Shift+下箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlDown	Shift+下箭头	Global	5
+Edit.SizeControlDown	Shift+下箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlDownGrid	Shift+下箭头	Global	0,1,2,3,4,6,7,8
+Edit.SizeControlLeft	Ctrl+Shift+左箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.SizeControlLeft	Ctrl+Shift+左箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlLeft	Shift+左箭头	Global	5
+Edit.SizeControlLeft	Shift+左箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlLeftGrid	Shift+左箭头	Global	0,1,2,3,4,6,7,8
+Edit.SizeControlRight	Ctrl+Shift+右箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.SizeControlRight	Ctrl+Shift+右箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlRight	Shift+右箭头	Global	5
+Edit.SizeControlRight	Shift+右箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlRightGrid	Shift+右箭头	Global	0,1,2,3,4,6,7,8
+Edit.SizeControlUp	Ctrl+Shift+上箭头	Global	0,1,2,3,4,5,6,7,8
+Edit.SizeControlUp	Ctrl+Shift+上箭头	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlUp	Shift+上箭头	Global	5
+Edit.SizeControlUp	Shift+上箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Edit.SizeControlUpGrid	Shift+上箭头	Global	0,1,2,3,4,6,7,8
+Edit.SmartBreakLine	Shift+Enter	Global	0,1,2,3,4,5,6,7,8
+Edit.SortLines	Shift+Alt+L, Shift+Alt+S	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.StopHidingCurrent	Ctrl+M, Ctrl+U	Text Editor	0,1,2,3,4,6,8
+Edit.StopOutlining	Ctrl+M, Ctrl+P	Text Editor	0,1,2,3,4,6,8
+Edit.StopOutlining	Ctrl+M, P	Text Editor	4
+Edit.StopSearch	Alt+F3, S	Global	0,1,2,3,4,6,7,8
+Edit.SurroundWith	Ctrl+E, Ctrl+U	Text Editor	1
+Edit.SurroundWith	Ctrl+K, Ctrl+S	Global	0,1,2,3,4,6,7
+Edit.SurroundWith	Ctrl+K, S	Global	4
+Edit.SwapAnchor	Ctrl+E, A	Text Editor	4
+Edit.SwapAnchor	Ctrl+E, Ctrl+A	Text Editor	4
+Edit.SwapAnchor	Ctrl+K, Ctrl+A	Text Editor	0,1,2,3,4,6,7,8
+Edit.SwapAnchor	Ctrl+Shift+X	Text Editor	5
+Edit.SwitchbetweenautomaticandtabonlyIntelliSensecompletion	Ctrl+Alt+空格键	Text Editor	0,2,3,4,5,6,7,8
+Edit.TabifySelectedLines	Ctrl+Q	Text Editor	7
+Edit.TabLeft	Shift+选项卡	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.TabLeft	Shift+选项卡	Windows 窗体设计器	0,1,2,3,4,5,6,7,8
+Edit.ToggleAllOutlining	Ctrl+M, Ctrl+L	Text Editor	0,1,2,3,4,6,8
+Edit.ToggleAllOutlining	Ctrl+M, L	Text Editor	4
+Edit.ToggleBlockComment	Ctrl+Shift+/	Text Editor	0,1,2,3,4,5,6,7
+Edit.ToggleBlockComment	Shift+Alt+A	Text Editor	8
+Edit.ToggleBookmark	Ctrl+B, Ctrl+T	Text Editor	4
+Edit.ToggleBookmark	Ctrl+B, T	Text Editor	4
+Edit.ToggleBookmark	Ctrl+F2	Global	6
+Edit.ToggleBookmark	Ctrl+F2	Text Editor	5
+Edit.ToggleBookmark	Ctrl+K, Ctrl+K	Text Editor	0,1,2,3,4,6,7,8
+Edit.ToggleBookmark	Ctrl+K, T	Text Editor	3
+Edit.ToggleLineComment	Ctrl+/	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.ToggleLineComment	Ctrl+Alt+/	Text Editor	1
+Edit.ToggleLineComment	Ctrl+K, Ctrl+/	Text Editor	0,1,2,3,4,6,7,8
+Edit.ToggleOutliningExpansion	Ctrl+M, Ctrl+M	Text Editor	0,1,2,3,4,6,8
+Edit.ToggleOutliningExpansion	Ctrl+M, M	Text Editor	4
+Edit.ToggleTaskListShortcut	Ctrl+K, Ctrl+H	Text Editor	0,1,2,3,4,6,7,8
+Edit.ToggleTaskListShortcut	Ctrl+K, H	Text Editor	4
+Edit.ToggleWordWrap	Alt+Z	Text Editor	8
+Edit.ToggleWordWrap	Ctrl+E, Ctrl+W	Text Editor	0,1,2,4,5,6,7,8
+Edit.ToggleWordWrap	Ctrl+E, W	Text Editor	4
+Edit.UncommentSelection	Ctrl+E, Ctrl+U	Text Editor	4
+Edit.UncommentSelection	Ctrl+E, U	Text Editor	4
+Edit.UncommentSelection	Ctrl+K, Ctrl+U	Text Editor	0,1,2,3,4,6,7,8
+Edit.UncommentSelection	Ctrl+Shift+/	Text Editor	8
+Edit.UncommentSelection	Ctrl+Shift+Alt+/	Text Editor	1
+Edit.Undo	Alt+Backsapce	Global	0,1,2,3,4,5,6,7,8
+Edit.Undo	Ctrl+Z	Global	0,1,2,3,4,5,6,7,8
+Edit.UntabifySelectedLines	Ctrl+Shift+Q	Text Editor	7
+Edit.ViewBottom	Ctrl+PgDn	Text Editor	0,1,2,4,5,6,7,8
+Edit.ViewBottomExtend	Ctrl+Shift+PgDn	Text Editor	0,1,2,4,5,6,7,8
+Edit.ViewTop	Ctrl+PgUp	Text Editor	0,1,2,4,5,6,7,8
+Edit.ViewTopExtend	Ctrl+Shift+PgUp	Text Editor	0,1,2,4,5,6,7,8
+Edit.ViewWhiteSpace	Ctrl+Alt+T	Text Editor	5
+Edit.ViewWhiteSpace	Ctrl+E, Ctrl+S	Text Editor	4
+Edit.ViewWhiteSpace	Ctrl+E, S	Text Editor	4
+Edit.ViewWhiteSpace	Ctrl+R, Ctrl+W	Text Editor	0,1,2,4,5,6,7,8
+Edit.ViewWhiteSpace	Ctrl+Shift+8	Global	6
+Edit.WordDeleteToEnd	Ctrl+Del	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.WordDeleteToStart	Ctrl+Backsapce	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.WordNext	Ctrl+右箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.WordNextExtend	Ctrl+Shift+右箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.WordNextExtendColumn	Ctrl+Shift+Alt+右箭头	Text Editor	3
+Edit.WordPrevious	Ctrl+左箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.WordPreviousExtend	Ctrl+Shift+左箭头	Text Editor	0,1,2,3,4,5,6,7,8
+Edit.WordPreviousExtendColumn	Ctrl+Shift+Alt+左箭头	Text Editor	3
+EditorContextMenus.CodeWindow.Annotation.MoveToNextAnnotation	Ctrl+K, Ctrl+右箭头	Global	0,1,2,3,4,6,7,8
+EditorContextMenus.CodeWindow.Annotation.MoveToPreviousAnnotation	Ctrl+K, Ctrl+左箭头	Global	0,1,2,3,4,6,7,8
+EditorContextMenus.CodeWindow.Annotation.ShowLineAnnotations	Ctrl+K, Ctrl+M	Global	0,1,2,3,4,6,7,8
+EditorContextMenus.CodeWindow.Annotation.ShowStructure	Ctrl+K, Ctrl+G	Global	0,1,2,3,4,6,7,8
+EditorContextMenus.CodeWindow.Breakpoint.BreakpointConditions	Alt+F9, C	Global	0,1,2,3,4,5,7,8
+EditorContextMenus.CodeWindow.Breakpoint.BreakpointEditlabels	Alt+F9, L	Global	0,1,2,3,4,5,7,8
+EditorContextMenus.CodeWindow.Breakpoint.BreakpointQuickSettings	Alt+F9, Q	Global	0,1,2,3,4,5,7,8
+EditorContextMenus.CodeWindow.Breakpoint.BreakpointSettings	F2	断点窗口	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.Breakpoint.InsertDependentBreakpoint	Shift+Alt+F9, D	Global	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.Breakpoint.InsertTemporaryBreakpoint	Shift+Alt+F9, T	Global	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.Execute	Ctrl+Alt+F5	Global	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.ExecuteInInteractive	Alt+Enter	FSharpEditorFactory	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.ExecuteLineInInteractive	Alt+'	FSharpEditorFactory	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.FormatXAML	Ctrl+K, Ctrl+2	Global	0,1,2,3,4,6,7,8
+EditorContextMenus.CodeWindow.GoToView	Ctrl+M, Ctrl+G	Global	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.ImplementMonoBehaviours	Ctrl+Shift+M	Text Editor	0,1,2,3,4,6,8
+EditorContextMenus.CodeWindow.PeekHeaderCodeFile	Ctrl+K, Ctrl+J	Text Editor	0,1,2,3,4,6,7
+EditorContextMenus.CodeWindow.QuickActionsForPosition	Ctrl+.	Global	0,1,2,3,4,5,6,7,8
+EditorContextMenus.CodeWindow.RemoveAndSort	Ctrl+R, Ctrl+G	Global	0,1,2,4,6,7,8
+EditorContextMenus.CodeWindow.RemoveAndSort	Ctrl+R, G	Global	0,1,2,4,6,7,8
+EditorContextMenus.CodeWindow.ToggleHeaderCodeFile	Alt+O	Global	2
+EditorContextMenus.CodeWindow.ToggleHeaderCodeFile	Ctrl+K, Ctrl+O	Text Editor	0,1,2,3,4,6,7,8
+EditorContextMenus.CodeWindow.ViewCallHierarchy	Ctrl+K, Ctrl+E	Global	3
+EditorContextMenus.CodeWindow.ViewCallHierarchy	Ctrl+K, Ctrl+T	Global	0,1,2,4,6,7,8
+EditorContextMenus.CodeWindow.ViewCallHierarchy	Ctrl+K, E	Global	3
+EditorContextMenus.CodeWindow.ViewCallHierarchy	Ctrl+K, T	Global	0,1,2,4,6,7,8
+EditorContextMenus.FileHealthIndicator.RunDefaultCodeCleanup	Ctrl+K, Ctrl+E	Text Editor	0,1,2,3,4,6,7,8
+EditorContextMenus.Navigate.GoToContainingBlock	Ctrl+[	Text Editor	1
+EditorContextMenus.Navigate.GoToContainingBlock	Shift+Alt+[	Text Editor	0,1,2,3,4,5,6,7,8
+File.CloseSolution	Ctrl+K, F	Global	8
+File.CopyFullPath	Ctrl+K, P	Global	8
+File.Exit	Alt+F4	Global	0,1,2,3,4,5,6,7,8
+File.NewFile	Ctrl+N	Global	0,1,2,4,5,6,8
+File.NewFile	Ctrl+Shift+N	Global	7
+File.NewProject	Ctrl+N	Global	3,7
+File.NewProject	Ctrl+Shift+N	Global	0,1,2,3,4,5,6,8
+File.OpenContainingFolder	Ctrl+K, R	Global	8
+File.OpenFile	Ctrl+F12	Global	5
+File.OpenFile	Ctrl+O	Global	0,1,2,4,5,6,8
+File.OpenFile	Ctrl+Shift+O	Global	7
+File.OpenFolder	Ctrl+Shift+Alt+O	Global	0,1,2,3,4,5,6,7,8
+File.OpenProject	Ctrl+O	Global	3,7
+File.OpenProject	Ctrl+Shift+O	Global	0,1,2,3,4,5,6
+File.OpenWebSite	Shift+Alt+O	Global	0,1,3,4,5,6,7,8
+File.Print	Ctrl+P	Global	0,1,2,3,4,5,6,7
+File.Print	Ctrl+Shift+Alt+F2	Global	5
+File.Print	Ctrl+Shift+F12	Global	5
+File.Rename	F2	团队资源管理器	0,1,2,3,4,5,6,7,8
+File.Rename	F2	Global	5,6
+File.Rename	F2	Solution Explorer	0,1,2,3,4,5,6,7,8
+File.SaveAll	Ctrl+K, S	Global	8
+File.SaveAll	Ctrl+Shift+S	Global	0,1,2,3,4,5,6,7,8
+File.SaveSelectedItems	Ctrl+S	Global	0,1,2,3,4,5,6,7,8
+File.SaveSelectedItems	Shift+F12	Global	5
+File.SaveSelectedItemsAs	F12	Global	5
+File.ViewinBrowser	Ctrl+Shift+W	Global	0,1,2,3,5,6,7,8
+FocusAllEnvironmentsComboBox	F6	Rest API 编辑器	0,1,2,3,4,5,6,7,8
+FocusAllRequestsComboBox	F4	Rest API 编辑器	0,1,2,3,4,5,6,7,8
+FocusSchemaSelection	F4	JSON 编辑器	0,1,2,3,4,5,6,7,8
+Format.AlignBottoms	Ctrl+Shift+下箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.AlignCenters	Shift+F9	VC 对话框编辑器	0,1,2,3,4,6,7,8
+Format.AlignLefts	Ctrl+Shift+左箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.AlignMiddles	F9	VC 对话框编辑器	0,1,2,3,4,6,7,8
+Format.AlignRights	Ctrl+Shift+右箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.AlignTops	Ctrl+Shift+上箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.Bold	Ctrl+B	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Format.ButtonBottom	Ctrl+B	VC 对话框编辑器	0,1,2,3,4,6,7,8
+Format.ButtonBottom	Ctrl+Shift+B	VC 对话框编辑器	5
+Format.ButtonRight	Ctrl+B	VC 对话框编辑器	5
+Format.ButtonRight	Ctrl+R	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.CenterHorizontal	Ctrl+Shift+F9	VC 对话框编辑器	0,1,2,3,4,6,7,8
+Format.CenterHorizontal	F9	VC 对话框编辑器	5
+Format.CenterHorizontally	Ctrl+Shift+F9	VC 对话框编辑器	5
+Format.CenterVertical	Ctrl+F9	VC 对话框编辑器	0,1,2,3,4,6,7,8
+Format.CenterVertical	Shift+F9	VC 对话框编辑器	5
+Format.CenterVertically	Ctrl+F9	VC 对话框编辑器	5
+Format.CheckMnemonics	Ctrl+M	VC 对话框编辑器	0,1,2,3,4,6,7,8
+Format.ConverttoHyperlink	Ctrl+L	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Format.ConverttoHyperlink	Ctrl+L	HTML 编辑器源视图	7
+Format.EditText	F2	XAML Designer	0,1,2,3,4,5,6,7,8
+Format.InsertBookmark	Ctrl+Shift+L	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Format.InsertBookmark	Ctrl+Shift+L	HTML 编辑器源视图	7
+Format.Italic	Ctrl+I	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Format.MakeSameHeight	Ctrl+\	VC 对话框编辑器	5
+Format.MakeSameSize	Ctrl+=	VC 对话框编辑器	5
+Format.MakeSameWidth	Ctrl+-	VC 对话框编辑器	5
+Format.ResetAll	Ctrl+Shift+R	XAML Designer	0,1,2,3,4,5,6,7,8
+Format.SizetoContent	F7	VC 对话框编辑器	5
+Format.SizetoContent	Shift+F7	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.SpaceAcross	Alt+右箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.SpaceAcross	Alt+左箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.SpaceDown	Alt+上箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.SpaceDown	Alt+下箭头	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.TabOrder	Ctrl+D	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.TestDialog	Ctrl+T	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.ToggleGuides	Ctrl+G	VC 对话框编辑器	0,1,2,3,4,5,6,7,8
+Format.Underline	Ctrl+U	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+GitHub.Copilot.Chat.NewEditsThread	Ctrl+Shift+N	GitHub Copilot 聊天	0,1,2,3,4,5,6,7,8
+GraphView.BottomtoTop	Alt+上箭头	XML 架构设计器	0,1,2,3,4,5,6,7,8
+GraphView.LefttoRight	Alt+右箭头	XML 架构设计器	0,1,2,3,4,5,6,7,8
+GraphView.RighttoLeft	Alt+左箭头	XML 架构设计器	0,1,2,3,4,5,6,7,8
+GraphView.ToptoBottom	Alt+下箭头	XML 架构设计器	0,1,2,3,4,5,6,7,8
+Help.AddandRemoveHelpContent	Ctrl+Alt+F1	Global	0,1,2,3,4,5,6,7,8
+Help.F1Help	F1	Global	0,1,2,3,4,5,6,7
+Help.UnityAPIReference	Ctrl+Alt+M, Ctrl+H	Global	0,1,2,3,4,5,6,7,8
+Help.ViewHelp	Ctrl+F1	Global	0,1,2,3,5,6,7,8
+Help.ViewHelp	Ctrl+F1, Ctrl+V	Global	4
+Help.ViewHelp	Ctrl+F1, V	Global	4
+Help.WindowHelp	Shift+F1	Global	0,1,2,3,4,5,6,7,8
+Image.AirbrushTool	Ctrl+A	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.BrushTool	Ctrl+B	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.CopyandOutlineSelection	Ctrl+Shift+U	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.DrawOpaque	Ctrl+J	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.EllipseTool	Alt+P	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.EraseTool	Ctrl+Shift+I	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.FilledEllipseTool	Ctrl+Shift+Alt+P	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.FilledRectangleTool	Ctrl+Shift+Alt+R	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.FilledRoundedRectangleTool	Ctrl+Shift+Alt+W	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.FillTool	Ctrl+F	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.FlipHorizontal	Ctrl+H	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.FlipVertical	Shift+Alt+H	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.LargerBrush	Ctrl+=	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.LineTool	Ctrl+L	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.MagnificationTool	Ctrl+M	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.Magnify	Ctrl+Shift+M	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.NewImageType	Ins	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.NextColor	Ctrl+]	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.NextColor	Ctrl+右箭头	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.NextRightColor	Ctrl+Shift+]	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.NextRightColor	Ctrl+Shift+右箭头	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.OutlinedEllipseTool	Shift+Alt+P	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.OutlinedRectangleTool	Shift+Alt+R	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.OutlinedRoundedRectangleTool	Shift+Alt+W	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.PencilTool	Ctrl+I	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.PreviousColor	Ctrl+[	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.PreviousColor	Ctrl+左箭头	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.PreviousRightColor	Ctrl+Shift+[	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.PreviousRightColor	Ctrl+Shift+左箭头	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.RectangleSelectionTool	Shift+Alt+S	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.RectangleTool	Alt+R	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.Rotate90Degrees	Ctrl+Shift+H	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.RoundedRectangleTool	Alt+W	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.ShowGrid	Ctrl+Alt+S	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.ShowTileGrid	Ctrl+Shift+Alt+S	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.SmallBrush	Ctrl+.	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.SmallerBrush	Ctrl+-	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.TextTool	Ctrl+T	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.UseSelectionasBrush	Ctrl+U	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.ZoomIn	Ctrl+上箭头	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.ZoomIn	Ctrl+Shift+.	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.ZoomOut	Ctrl+下箭头	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+Image.ZoomOut	Ctrl+Shift+,	VC 图像编辑器	0,1,2,3,4,5,6,7,8
+InteractiveConsole.BreakLine	Shift+Enter	交互窗口	0,1,2,3,4,5,6,7,8
+InteractiveConsole.CopyCode	Ctrl+Shift+C	交互窗口	0,1,2,3,4,5,6,7,8
+InteractiveConsole.CopyToInteractive	Ctrl+K, Ctrl+Enter	Text Editor	0,1,2,3,4,6,7,8
+InteractiveConsole.ExecuteInInteractive	Ctrl+E, Ctrl+E	C# 编辑器	0,1,2,3,4,5,6,7,8
+InteractiveConsole.ExecuteInInteractive	Ctrl+E, E	C# 编辑器	0,1,2,3,4,5,6,7,8
+InteractiveConsole.ExecuteOrPasteInput	Ctrl+Enter	交互窗口	0,1,2,3,4,5,6,7,8
+InteractiveConsole.HistoryNext	Alt+下箭头	交互窗口	0,1,2,3,4,5,6,7,8
+InteractiveConsole.HistoryPrevious	Alt+上箭头	交互窗口	0,1,2,3,4,5,6,7,8
+InteractiveConsole.SearchHistoryNext	Ctrl+Alt+下箭头	交互窗口	0,1,2,3,4,5,6,7,8
+InteractiveConsole.SearchHistoryPrevious	Ctrl+Alt+上箭头	交互窗口	0,1,2,3,4,5,6,7,8
+InvokeAPIUsageExamples	Alt+O	Text Editor	0,1,2,3,4,5,6,7,8
+ManageExtensions	Ctrl+Shift+X	Global	8
+MoveLeftEdgetotheleft	Ctrl+Shift+,	XAML Designer	0,1,2,3,4,5,6,7,8
+MoveLeftEdgetotheright	Ctrl+Shift+.	XAML Designer	0,1,2,3,4,5,6,7,8
+MoveRightEdgetotheleft	Ctrl+Shift+Alt+,	XAML Designer	0,1,2,3,4,5,6,7,8
+MoveRightEdgetotheright	Ctrl+Shift+Alt+.	XAML Designer	0,1,2,3,4,5,6,7,8
+OpenMemoryLayoutViewer	Ctrl+M, Ctrl+W	Text Editor	0,1,2,3,4,6,8
+OtherContextMenus.浏览器链接.RefreshLinkedBrowsers	Ctrl+Alt+Enter	Global	0,2,3,4,5,6,7,8
+OtherContextMenus.BasicContext.视图设计器拆分	Ctrl+Shift+F7	HTML 编辑器源视图	0,1,2,3,4,5,6,7,8
+OtherContextMenus.BasicContext.视图设计器拆分	Ctrl+Shift+F7	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ColumnContext.InsertColumn	Ins	数据集编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.DbTableContext.Add.Column	Ctrl+L	数据集编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ErrorList.Copyrow	Ctrl+Shift+C	错误列表工具窗口	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ErrorList.Searchthewebforhelp	Ctrl+F1	错误列表工具窗口	0,1,2,3,4,5,6,7,8
+OtherContextMenus.FSI控制台上下文.开始调试	Ctrl+Alt+D	未知的编辑器	0,2,3,4,5,6,7,8
+OtherContextMenus.FSI控制台上下文.停止调试	Ctrl+Shift+D	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.FSI控制台上下文.退出F#交互进程	Ctrl+Alt+Q	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.FSI控制台上下文.CancelInteractiveEvaluation	Ctrl+Break	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.FSI控制台上下文.ResetInteractiveSession	Ctrl+Alt+R	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.GraphView.RemovefromWorkspace	Del	XML 架构设计器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.HTMLContext.GoToController	Ctrl+M, Ctrl+G	HTML 编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.HTMLContext.GoToController	Ctrl+M, Ctrl+G	HTML 编辑器源视图	0,1,2,3,4,5,6,7,8
+OtherContextMenus.HTMLContext.WrapWithdiv	Shift+Alt+W	HTML 编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.InlineDiffSettings.Diff.InlineView	Ctrl+\, Ctrl+1	Text Editor	0,1,2,3,4,5,6,7,8
+OtherContextMenus.InlineDiffSettings.Diff.LeftOnlyView	Ctrl+\, Ctrl+3	Text Editor	0,1,2,3,4,5,6,7,8
+OtherContextMenus.InlineDiffSettings.Diff.RightOnlyView	Ctrl+\, Ctrl+4	Text Editor	0,1,2,3,4,5,6,7,8
+OtherContextMenus.InlineDiffSettings.Diff.SideBySideView	Ctrl+\, Ctrl+2	Text Editor	0,1,2,3,4,5,6,7,8
+OtherContextMenus.JSONContext.ReloadSchemas	Ctrl+Shift+J	JSON 编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.AddNewDiagram	Ins	Global	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.MoveProperties.Down	Alt+下箭头	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.MoveProperties.Down5	Alt+PgDn	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.MoveProperties.ToBottom	Alt+End	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.MoveProperties.ToTop	Alt+Home	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.MoveProperties.Up	Alt+上箭头	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.MoveProperties.Up5	Alt+PgUp	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.Refactor.Rename	Ctrl+R, R	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.MicrosoftDataEntityDesignContext.RemovefromDiagram	Shift+Del	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.AddResource	Ctrl+Shift+A	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.AddStringResource	Shift+Alt+A	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.ClearCell	Del	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.DeleteComment	Shift+Alt+F2	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.DeleteResource	Ctrl+Del	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.EditComment	Shift+F2	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.MoveResource	Ctrl+Shift+M	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.ResourceExplorerGrid.ResourceExplorer.ReplaceFile	Ctrl+Shift+V	资源浏览器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.RestContext.SendRequest	Ctrl+Alt+S	Rest API 编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.SQLResultsGridTabContext.CopywithHeaders	Ctrl+Shift+C	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.SuggestionList.Apply	Ctrl+Alt+.	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.SuggestionList.Copy	Ctrl+C	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.SuggestionList.NextSuggestion	F8	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.SuggestionList.PreviousSuggestion	Shift+F8	未知的编辑器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.WebLivePreview上下文菜单.切换设计模式	Ctrl+Shift+D	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.WebLivePreview上下文菜单.使用实时数据	Ctrl+Shift+U	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.WebLivePreview上下文菜单.刷新	Ctrl+Shift+R	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.WebLivePreview上下文菜单.显示空元素	Ctrl+Shift+M	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+OtherContextMenus.WebLivePreview上下文菜单.显示源视图	Shift+F7	Web Live Preview 设计器	0,1,2,3,4,5,6,7,8
+PreviousHTMLDocumentView	Ctrl+PgUp	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+PreviousHTMLDocumentView	Ctrl+PgUp	HTML 编辑器源视图	0,1,2,4,5,6,7,8
+Project.AddClass	Shift+Alt+C	Global	4
+Project.AddContentPage	Ctrl+M, Ctrl+C	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Project.AddExistingItem	Ctrl+D	Global	3
+Project.AddExistingItem	Ctrl+Shift+D	Global	7
+Project.AddExistingItem	Shift+Alt+A	Global	0,1,2,3,4,5,6,7,8
+Project.AddNewItem	Alt+Ins	Global	1
+Project.AddNewItem	Ctrl+Alt+Ins	Text Editor	1
+Project.AddNewItem	Ctrl+D	Global	7
+Project.AddNewItem	Ctrl+Shift+A	Global	0,2,3,4,5,6,7,8
+Project.AddResource	Ctrl+R	Global	5
+Project.ClassWizard	Ctrl+Shift+X	Global	0,1,2,3,4,5,6,7
+Project.Override	Ctrl+Alt+Ins	Global	0,1,2,3,4,5,6,7,8
+Project.Previewchanges	Alt+;, Alt+C	Global	0,1,2,3,4,5,6,7,8
+Project.Properties	Alt+F7	Global	6
+Project.Publishselectedfiles	Alt+;, Alt+P	Global	0,1,2,3,4,5,6,7,8
+Project.Replaceselectedfilesfromserver	Alt+;, Alt+R	Global	0,1,2,3,4,5,6,7,8
+ProjectandSolutionContextMenus.Item.上移	Alt+上箭头	Solution Explorer	0,1,2,3,4,5,6,7,8
+ProjectandSolutionContextMenus.Item.下移	Alt+下箭头	Solution Explorer	0,1,2,3,4,5,6,7,8
+ProjectandSolutionContextMenus.Project.SolutionExplorer.CollapseAllDescendants	Ctrl+左箭头	Solution Explorer	0,1,2,3,4,5,6,7,8
+ProjectandSolutionContextMenus.ProjectReference.导航到项目	F12	Solution Explorer	0,1,2,3,4,5,6,7,8
+QueryDesigner.CancelRetrievingData	Ctrl+T	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.CancelRetrievingData	Ctrl+T	查询设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.Criteria	Ctrl+2	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.Criteria	Ctrl+2	查询设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.Diagram	Ctrl+1	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.Diagram	Ctrl+1	查询设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.ExecuteSQL	Ctrl+R	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.ExecuteSQL	Ctrl+R	查询设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.GotoRow	Ctrl+G	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.GotoRow	Ctrl+G	查询设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.JoinMode	Ctrl+Shift+J	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.JoinMode	Ctrl+Shift+J	查询设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.Results	Ctrl+4	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.Results	Ctrl+4	查询设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.SQL	Ctrl+3	查看设计器	0,1,2,3,4,5,6,7,8
+QueryDesigner.SQL	Ctrl+3	查询设计器	0,1,2,3,4,5,6,7,8
+Refactor.EncapsulateField	Ctrl+R, Ctrl+E	Global	0,1,2,4,6,7,8
+Refactor.EncapsulateField	Ctrl+R, E	Global	4
+Refactor.ExtractInterface	Ctrl+R, Ctrl+I	Global	0,2,4,6,7,8
+Refactor.ExtractInterface	Ctrl+R, I	Global	4
+Refactor.ExtractMethod	Ctrl+R, Ctrl+M	Global	0,1,2,4,6,7,8
+Refactor.ExtractMethod	Ctrl+R, M	Global	4
+Refactor.RemoveParameters	Ctrl+R, Ctrl+V	Global	0,2,4,6,7,8
+Refactor.RemoveParameters	Ctrl+R, V	Global	4
+Refactor.Rename	Ctrl+R, Ctrl+R	Global	0,1,2,4,6,7,8
+Refactor.Rename	Ctrl+R, R	Global	4
+Refactor.Rename	F2	Text Editor	4,8
+Refactor.Rename	Shift+Alt+R	Global	2
+Refactor.ReorderParameters	Ctrl+R, Ctrl+O	Global	0,2,4,6,7,8
+Refactor.ReorderParameters	Ctrl+R, O	Global	4
+ReplaceMacroInline	Ctrl+M, Ctrl+I	Text Editor	0,1,2,3,4,6,8
+SearchOnline	Ctrl+M, Ctrl+F	Text Editor	0,1,2,3,4,6,8
+ShowOntheflyDocumentation	Ctrl+M, Ctrl+D	Text Editor	0,1,2,3,4,6,8
+SolutionExplorer.SyncWithActiveDocument	Ctrl+[, Ctrl+S	Global	0,1,2,3,4,5,6,7
+SolutionExplorer.SyncWithActiveDocument	Ctrl+[, S	Global	0,1,2,3,4,5,6,7
+SolutionExplorer.SyncWithActiveDocument	Ctrl+Alt+F	Global	1
+SolutionExplorer.SyncWithActiveDocument	Shift+Alt+L	Global	1
+SQL.ExecuteWithDebugger	Alt+F5	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.ExpandWildcards	Ctrl+R, Ctrl+E	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.ExpandWildcards	Ctrl+R, Ctrl+E	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.ExpandWildcards	Ctrl+R, E	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.ExpandWildcards	Ctrl+R, E	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.FullyqualifyNames	Ctrl+R, Ctrl+Q	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.FullyqualifyNames	Ctrl+R, Ctrl+Q	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.FullyqualifyNames	Ctrl+R, Q	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.FullyqualifyNames	Ctrl+R, Q	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.MovetoSchema	Ctrl+R, Ctrl+M	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.MovetoSchema	Ctrl+R, Ctrl+M	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.MovetoSchema	Ctrl+R, M	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.MovetoSchema	Ctrl+R, M	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.QueryResultsNewRow	Alt+End	查询结果	0,1,2,3,4,5,6,7,8
+SQL.QueryResultsRefresh	Shift+Alt+R	查询结果	0,1,2,3,4,5,6,7,8
+SQL.QueryResultsStop	Alt+Break	查询结果	0,1,2,3,4,5,6,7,8
+SQL.Rename	Ctrl+R, Ctrl+R	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.Rename	Ctrl+R, Ctrl+R	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.Rename	Ctrl+R, R	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.Rename	Ctrl+R, R	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.Rename	F2	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.Rename	F2	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+SQL.SSDTSchemaCompareCompare	Shift+Alt+C	Microsoft SQL Server Data Tools，架构比较	0,1,2,3,4,5,6,7,8
+SQL.SSDTSchemaCompareGenerateScript	Shift+Alt+G	Microsoft SQL Server Data Tools，架构比较	0,1,2,3,4,5,6,7,8
+SQL.SSDTSchemaCompareNextChange	Shift+Alt+.	Microsoft SQL Server Data Tools，架构比较	0,1,2,3,4,5,6,7,8
+SQL.SSDTSchemaComparePreviousChange	Shift+Alt+,	Microsoft SQL Server Data Tools，架构比较	0,1,2,3,4,5,6,7,8
+SQL.SSDTSchemaCompareStop	Alt+Break	Microsoft SQL Server Data Tools，架构比较	0,1,2,3,4,5,6,7,8
+SQL.SSDTSchemaCompareWriteUpdates	Shift+Alt+U	Microsoft SQL Server Data Tools，架构比较	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorCancelQuery	Alt+Break	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorCancelQuery	Alt+Break	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorExecuteQuery	Ctrl+Shift+E	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorExecuteQuery	Ctrl+Shift+E	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorResultsAsFile	Ctrl+D, F	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorResultsAsFile	Ctrl+D, F	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorResultsAsGrid	Ctrl+D, G	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorResultsAsGrid	Ctrl+D, G	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorResultsAsText	Ctrl+D, T	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorResultsAsText	Ctrl+D, T	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorShowEstimatedPlan	Ctrl+D, E	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorShowEstimatedPlan	Ctrl+D, E	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorToggleExecutionPlan	Ctrl+D, A	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorToggleExecutionPlan	Ctrl+D, A	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorToggleResultsPane	Ctrl+D, R	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+SQL.TSqlEditorToggleResultsPane	Ctrl+D, R	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+Table.ColumntotheLeft	Ctrl+Alt+左箭头	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Table.ColumntotheRight	Ctrl+Alt+右箭头	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Table.RowAbove	Ctrl+Alt+上箭头	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Table.RowBelow	Ctrl+Alt+下箭头	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+Team.Git.Commit	Ctrl+Enter	Git	0,1,2,3,4,5,6,7,8
+Team.Git.GoToChild	Alt+PgUp	Git	0,1,2,3,4,5,6,7,8
+Team.Git.GoToChild	Alt+PgUp	Global	0,1,2,3,4,5,6,7
+Team.Git.GoToGitActiveRepositories	Ctrl+0, Ctrl+E	Global	0,1,2,3,4,5,6,7,8
+Team.Git.GoToGitActiveRepositories	Ctrl+0, E	Global	0,1,2,3,4,5,6,7,8
+Team.Git.GoToGitSynchronization	Ctrl+0, Ctrl+Y	Global	0,1,2,3,4,5,6,7,8
+Team.Git.GoToGitSynchronization	Ctrl+0, Y	Global	0,1,2,3,4,5,6,7,8
+Team.Git.GoToParent	Alt+PgDn	Git	0,1,2,3,4,5,6,7,8
+Team.Git.GoToParent	Alt+PgDn	Global	0,1,2,3,4,5,6,7
+Team.GotoNextWorkItem	Shift+Alt+N	工作项结果视图	0,1,2,3,4,5,6,7,8
+Team.GotoPreviousWorkItem	Shift+Alt+P	工作项结果视图	0,1,2,3,4,5,6,7,8
+Team.NewLinkedWorkItem	Shift+Alt+L	工作项编辑器	0,1,2,3,4,5,6,7,8
+Team.NewLinkedWorkItem	Shift+Alt+L	工作项查询视图	0,1,2,3,4,5,6,7,8
+Team.NewLinkedWorkItem	Shift+Alt+L	工作项结果视图	0,1,2,3,4,5,6,7,8
+Team.Refresh	F5	工作项查询视图	0,1,2,3,4,5,6,7,8
+Team.Refresh	F5	工作项结果视图	0,1,2,3,4,5,6,7,8
+Team.TeamExplorerSearch	Ctrl+'	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToBuilds	Ctrl+0, B	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToBuilds	Ctrl+0, Ctrl+B	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToConnect	Ctrl+0, C	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToConnect	Ctrl+0, Ctrl+C	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToDocuments	Ctrl+0, Ctrl+D	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToDocuments	Ctrl+0, D	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitNavigation	Alt+Home	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitNextSectionContent	Alt+下箭头	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitPageContent	Alt+0	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitPreviousSectionContent	Alt+上箭头	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection1Content	Alt+1	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection2Content	Alt+2	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection3Content	Alt+3	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection4Content	Alt+4	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection5Content	Alt+5	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection6Content	Alt+6	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection7Content	Alt+7	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection8Content	Alt+8	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToGitSection9Content	Alt+9	Git	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToHome	Ctrl+0, Ctrl+H	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToHome	Ctrl+0, H	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToMyWork	Ctrl+0, Ctrl+M	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToMyWork	Ctrl+0, M	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToPendingChanges	Ctrl+0, Ctrl+P	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToPendingChanges	Ctrl+0, P	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToSettings	Ctrl+0, Ctrl+S	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToSettings	Ctrl+0, S	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerNavigation	Alt+Home	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerNextSectionContent	Alt+下箭头	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerPageContent	Alt+0	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerPreviousSectionContent	Alt+上箭头	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection1Content	Alt+1	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection2Content	Alt+2	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection3Content	Alt+3	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection4Content	Alt+4	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection5Content	Alt+5	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection6Content	Alt+6	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection7Content	Alt+7	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection8Content	Alt+8	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToTeamExplorerSection9Content	Alt+9	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToWebAccess	Ctrl+0, A	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToWebAccess	Ctrl+0, Ctrl+A	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToWorkItems	Ctrl+0, Ctrl+W	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.GoToWorkItems	Ctrl+0, W	Global	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.TeamExplorerNavigateBackward	Alt+左箭头	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.Commands.TeamExplorerNavigateForward	Alt+右箭头	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.MergeContextMenu.SetFocusonLeftWindow	Alt+1	合并编辑器窗口	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.MergeContextMenu.SetFocusonResultWindow	Alt+2	合并编辑器窗口	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.MergeContextMenu.SetFocusonRightWindow	Alt+3	合并编辑器窗口	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.MyWorkPageInProgress.TfsContextMyWorkPageCreateCopyWI	Shift+Alt+C	团队资源管理器	0,1,2,3,4,5,6,7,8
+TeamFoundationContextMenus.MyWorkPageInProgress.TfsContextMyWorkPageNewLinkedWI	Shift+Alt+L	团队资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.ClearResultsForAllTests	Ctrl+R, Del	Global	0,1,2,4,6,7,8
+TestExplorer.ClearResultsForSelectedTests	Del	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.ClearResultsForSelectedTests	Del	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.ClearResultsForTestsInView	Shift+Del	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.ClearResultsForTestsInView	Shift+Del	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.ClearTestFilters	Ctrl+D, Ctrl+F	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.ClearTestFilters	Ctrl+D, Ctrl+F	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.ClearTestFilters	Ctrl+D, Ctrl+F	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.CollapseAllGroups	Ctrl+左箭头	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.CollapseAllGroups	Ctrl+左箭头	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.CollapseAllGroups	Ctrl+左箭头	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.DebugAllTests	Ctrl+R, Ctrl+A	Global	0,1,2,4,6,7,8
+TestExplorer.DebugAllTestsInContext	Ctrl+R, Ctrl+T	Global	0,1,2,4,6,7,8
+TestExplorer.DebugAllTestsInContext	Ctrl+U, Ctrl+D	Text Editor	1
+TestExplorer.DebugLastRun	Ctrl+R, D	Global	0,1,2,4,6,7,8
+TestExplorer.DebugSelectedTests	Ctrl+R, Ctrl+T	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.DebugSelectedTests	Ctrl+R, Ctrl+T	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.DebugSelectedTests	Ctrl+R, Ctrl+T	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.DebugTestsInView	Ctrl+R, Ctrl+V	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.DebugTestsInView	Ctrl+R, Ctrl+V	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.DebugTestsInView	Ctrl+R, Ctrl+V	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.ExpandAllGroups	Ctrl+右箭头	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.ExpandAllGroups	Ctrl+右箭头	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.ExpandAllGroups	Ctrl+右箭头	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.GoToSearchBar	Ctrl+I	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.GoToSearchBar	Ctrl+I	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.GoToSearchBar	Ctrl+I	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.OpenTest	F12	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.OpenTest	F12	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.OpenTest	F12	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.OpenTestLog	Ctrl+L	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.OpenTestLog	Ctrl+L	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.OpenTestLog	Ctrl+L	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.PlayTestRunAudioCue	Ctrl+R, S	Global	0,1,2,4,6,7,8
+TestExplorer.RepeatLastRun	Ctrl+R, L	Global	0,1,2,4,6,7,8
+TestExplorer.RepeatLastRun	Ctrl+U, Ctrl+T	Global	1
+TestExplorer.RepeatLastRun	Ctrl+U, Ctrl+U	Global	1
+TestExplorer.RunAllTests	Ctrl+R, A	Global	0,1,2,4,6,7,8
+TestExplorer.RunAllTests	Ctrl+U, Ctrl+L	Global	1
+TestExplorer.RunAllTestsInContext	Ctrl+R, T	Global	0,1,2,4,6,7,8
+TestExplorer.RunAllTestsInContext	Ctrl+U, Ctrl+R	Text Editor	1
+TestExplorer.RunAllTestsInView	Ctrl+R, V	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunAllTestsInView	Ctrl+R, V	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.RunAllTestsInView	Ctrl+R, V	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunFailedTests	Ctrl+R, F	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunFailedTests	Ctrl+R, F	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.RunFailedTests	Ctrl+R, F	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunNotRunTests	Ctrl+R, N	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunNotRunTests	Ctrl+R, N	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.RunNotRunTests	Ctrl+R, N	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunPassedTests	Ctrl+R, P	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunPassedTests	Ctrl+R, P	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.RunPassedTests	Ctrl+R, P	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunSelectedTests	Ctrl+R, T	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunSelectedTests	Ctrl+R, T	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.RunSelectedTests	Ctrl+R, T	Live Unit Testing 选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunSelectedTestsUntilFailure	Ctrl+R, U	“测试资源管理器播放列表”选项卡	0,1,2,3,4,5,6,7,8
+TestExplorer.RunSelectedTestsUntilFailure	Ctrl+R, U	测试资源管理器	0,1,2,3,4,5,6,7,8
+TestExplorer.ShowTestExplorer	Ctrl+Alt+U	Global	1
+TestExplorer.ShowTestExplorer	Ctrl+E, T	Global	0,1,2,3,4,5,6,7,8
+TestExplorer.SyncTestInContext	Ctrl+E, S	Global	0,1,2,3,4,5,6,7,8
+Tools.CodeSnippetsManager	Ctrl+K, Ctrl+B	Global	0,1,2,3,4,6,7,8
+Tools.CustomizeKeyboard	Ctrl+K, Ctrl+S	Global	8
+Tools.ForceGC	Ctrl+Shift+Alt+F12, Ctrl+Shift+Alt+F12	Global	0,2,3,4,5,6,7,8
+Tools.GoToCommandLine	Ctrl+/	Global	0,1,2,5,6,7,8
+Tools.Options	Ctrl+,	Global	8
+TSqlEditorCloneQuery	Ctrl+Alt+N	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+TSqlEditorCloneQuery	Ctrl+Alt+N	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+TSqlEditorDatabaseCombo	Shift+Alt+PgDn	Microsoft SQL Server Data Tools, T-SQL 编辑器	0,1,2,3,4,5,6,7,8
+TSqlEditorDatabaseCombo	Shift+Alt+PgDn	Microsoft SQL Server Data Tools, T-SQL PDW 编辑器	0,1,2,3,4,5,6,7,8
+View.AllWindows	Shift+Alt+M	Global	0,1,2,3,4,5,6,7,8
+View.ASP.NETNonvisualControls	Ctrl+Shift+N	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+View.Backward	Alt+左箭头	Global	0,1,3,4,5,6,7
+View.BookmarkWindow	Ctrl+`	Global	1
+View.BookmarkWindow	Ctrl+K, Ctrl+W	Global	0,1,2,3,4,6,7
+View.BookmarkWindow	Ctrl+W, B	Global	4
+View.BookmarkWindow	Ctrl+W, Ctrl+B	Global	4
+View.BookmarkWindow	Ctrl+W, K	Global	3
+View.Branch	Ctrl+Alt+F3	Global	0,1,2,3,4,5,6,7,8
+View.BrowseNext	Ctrl+数字键 +	Global	6
+View.BrowseNext	Ctrl+Shift+1	Global	0,1,2,4,5,6,7,8
+View.BrowsePrevious	Ctrl+数字键 -	Global	6
+View.BrowsePrevious	Ctrl+Shift+2	Global	0,1,2,4,5,6,7,8
+View.CallHierarchy	Ctrl+Alt+K	Global	0,1,2,5,6,8
+View.CallHierarchy	Ctrl+W, C	Global	3
+View.CallHierarchy	Ctrl+W, Ctrl+C	Global	3
+View.CallHierarchy	Ctrl+W, Ctrl+K	Global	4
+View.CallHierarchy	Ctrl+W, K	Global	4
+View.ClassView	Ctrl+Shift+C	Global	0,1,2,3,4,5,6,7,8
+View.ClassView	Ctrl+W, C	Global	4
+View.ClassView	Ctrl+W, Ctrl+C	Global	4
+View.ClassViewGoToSearchCombo	Ctrl+K, Ctrl+V	Global	0,1,2,3,4,6,7,8
+View.CMakeTargets	Ctrl+C, Ctrl+T	Global	0,1,2,4,5,6,7,8
+View.CodeDefinitionWindow	Ctrl+\, Ctrl+D	Global	0,1,2,3,4,5,6,7,8
+View.CodeDefinitionWindow	Ctrl+\, D	Global	0,1,2,3,4,5,6,7,8
+View.CodeDefinitionWindow	Ctrl+Shift+V	Global	6
+View.CodeDefinitionWindow	Ctrl+W, Ctrl+D	Global	4
+View.CodeDefinitionWindow	Ctrl+W, D	Global	4
+View.CommandWindow	Ctrl+Alt+A	Global	0,1,2,3,4,5,6,7,8
+View.CommandWindow	Ctrl+W, A	Global	4
+View.CommandWindow	Ctrl+W, Ctrl+A	Global	4
+View.Containers	Ctrl+K, Ctrl+O	Global	0,1,2,3,4,6,7,8
+View.DataSources	Shift+Alt+D	Global	0,1,2,3,4,5,6,7,8
+View.DocumentOutline	Ctrl+Alt+D	Global	6
+View.DocumentOutline	Ctrl+Alt+T	Global	0,1,2,3,4,7,8
+View.DocumentOutline	Ctrl+W, Ctrl+U	Global	4
+View.DocumentOutline	Ctrl+W, U	Global	4
+View.EditLabel	F2	Global	0,1,2,4,7,8
+View.EditMaster	Ctrl+M, Ctrl+M	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+View.EntityDataModelBrowser	Ctrl+1	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+View.EntityDataModelMappingDetails	Ctrl+2	ADO.NET Entity Data Model Designer	0,1,2,3,4,5,6,7,8
+View.ErrorList	Ctrl+\, Ctrl+E	Global	0,1,2,3,4,5,6,7,8
+View.ErrorList	Ctrl+\, E	Global	0,1,2,3,4,5,6,7,8
+View.ErrorList	Ctrl+Shift+M	Global	8
+View.ErrorList	Ctrl+W, Ctrl+E	Global	3,4
+View.ErrorList	Ctrl+W, Ctrl+E	Text Editor	3
+View.ErrorList	Ctrl+W, E	Global	4
+View.F#交互窗口	Ctrl+Alt+F	Global	0,2,3,4,5,6,7,8
+View.FindSymbolResults	Ctrl+Alt+F12	Global	0,1,2,3,4,5,7,8
+View.FindSymbolResults	Ctrl+Alt+Y	Global	6
+View.FindSymbolResults	Ctrl+W, Ctrl+Q	Global	4
+View.FindSymbolResults	Ctrl+W, Q	Global	4
+View.Forward	Alt+右箭头	Global	0,1,3,4,5,6,7
+View.ForwardBrowseContext	Ctrl+Shift+7	Global	0,1,2,3,4,5,6,7,8
+View.FullScreen	Ctrl+K, Z	Global	8
+View.FullScreen	Shift+Alt+Enter	Global	0,1,2,3,4,5,6,7,8
+View.GitHub.Copilot.Chat	Ctrl+\, C	Global	0,1,2,3,4,5,6,7,8
+View.GitHub.Copilot.Chat	Ctrl+\, Ctrl+C	Global	0,1,2,3,4,5,6,7,8
+View.GitRepositoryWindow	Ctrl+0, Ctrl+R	Global	0,1,2,3,4,5,6,7,8
+View.GitRepositoryWindow	Ctrl+0, R	Global	0,1,2,3,4,5,6,7,8
+View.GitWindow	Ctrl+0, Ctrl+G	Global	0,1,2,3,4,5,6,7,8
+View.GitWindow	Ctrl+0, G	Global	0,1,2,3,4,5,6,7,8
+View.NavigateBackward	Alt+左箭头	Global	2,8
+View.NavigateBackward	Alt+左箭头	Web 浏览器	3
+View.NavigateBackward	Ctrl+-	Global	0,1,2,3,4,5,6,7
+View.NavigateBackward	Ctrl+数字键 *	Text Editor	5
+View.NavigateBackward	Ctrl+Shift+Backsapce	Global	1
+View.NavigateBackward	Ctrl+Shift+F2	Global	3
+View.NavigateForward	Alt+右箭头	Global	2,8
+View.NavigateForward	Alt+右箭头	Web 浏览器	3
+View.NavigateForward	Ctrl+Shift+-	Global	0,1,2,3,4,5,6,7,8
+View.NavigateForward	Ctrl+Shift+Alt+Backsapce	Global	1
+View.NextError	Ctrl+Shift+F12	Global	0,1,2,4,6,7,8
+View.NextError	F8	Global	8
+View.NextError	Shift+Alt+PgDn	Global	1
+View.NextTask	Ctrl+Shift+F12	Global	3
+View.NextView	Ctrl+PgDn	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+View.NextView	Ctrl+PgDn	HTML 编辑器源视图	0,1,2,3,4,5,6,7,8
+View.Notifications	Ctrl+\, Ctrl+N	Global	0,1,2,3,4,5,6,7,8
+View.ObjectBrowser	Ctrl+Alt+B	Global	7
+View.ObjectBrowser	Ctrl+Alt+J	Global	0,1,2,3,4,5,6,8
+View.ObjectBrowser	Ctrl+W, Ctrl+J	Global	4
+View.ObjectBrowser	Ctrl+W, J	Global	4
+View.ObjectBrowser	F2	Global	3
+View.ObjectBrowser	F2	HTML 编辑器设计视图	7
+View.ObjectBrowser	F2	Text Editor	7
+View.ObjectBrowser	Shift+Alt+F1	Global	5
+View.ObjectBrowserBack	Alt+-	Global	3
+View.ObjectBrowserForward	Shift+Alt+-	Global	3
+View.ObjectBrowserGoToSearchCombo	Ctrl+K, Ctrl+R	Global	0,1,2,3,6,7,8
+View.Output	Alt+1	Global	5
+View.Output	Alt+2	Global	6
+View.Output	Ctrl+Alt+O	Global	0,1,2,3,4,5,6,7,8
+View.Output	Ctrl+Shift+U	Global	8
+View.Output	Ctrl+W, Ctrl+O	Global	4
+View.Output	Ctrl+W, O	Global	4
+View.PackageManagerConsole	Ctrl+`	Global	8
+View.PendingChanges	Ctrl+Alt+F7	Global	0,1,2,3,4,5,7,8
+View.PendingCheckins	Ctrl+W, Ctrl+G	Global	4
+View.PendingCheckins	Ctrl+W, G	Global	4
+View.PopBrowseContext	Ctrl+数字键 *	Global	5,6
+View.PopBrowseContext	Ctrl+Shift+8	Global	0,1,2,4,5,7,8
+View.PreviousError	Shift+Alt+PgUp	Global	1
+View.PreviousError	Shift+F8	Global	8
+View.PropertiesWindow	Alt+Enter	Global	5,6
+View.PropertiesWindow	Ctrl+W	Global	5
+View.PropertiesWindow	Ctrl+W, Ctrl+P	Global	4
+View.PropertiesWindow	Ctrl+W, P	Global	4
+View.PropertiesWindow	F4	Global	0,1,2,3,4,7,8
+View.PropertyPages	Shift+F4	Global	0,1,2,3,4,7,8
+View.Publish	Ctrl+Alt+F9	Global	0,1,2,3,4,5,6,7,8
+View.QuickActions	Alt+Enter	Text Editor	0,1,2,3,4,5,6,7,8
+View.QuickActions	Alt+Enter	XAML Designer	0,1,2,3,4,5,6,7,8
+View.QuickActions	Ctrl+.	Text Editor	0,1,2,3,4,5,6,7,8
+View.QuickActions	Ctrl+.	XAML Designer	0,1,2,3,4,5,6,7,8
+View.QuickActions	Ctrl+R, Ctrl+F	Text Editor	1
+View.QuickActions	Ctrl+R, Ctrl+I	Text Editor	1
+View.QuickActions	Ctrl+R, Ctrl+O	Text Editor	1
+View.QuickActions	Ctrl+R, Ctrl+P	Text Editor	1
+View.QuickActions	Ctrl+R, Ctrl+S	Text Editor	1
+View.QuickActions	Ctrl+R, Ctrl+V	Text Editor	1
+View.QuickActions	Ctrl+Shift+Alt+A	Text Editor	1
+View.QuickActions	Ctrl+Shift+R	Text Editor	1
+View.QuickActions	Shift+Alt+Q	Text Editor	2
+View.QuickActionsForPosition	Ctrl+\, Ctrl+.	Text Editor	0,1,2,3,4,5,6,7,8
+View.Refresh	F5	团队资源管理器	0,1,2,3,4,5,6,7,8
+View.Refresh	F5	Team Foundation Build 详细信息编辑器	0,1,2,3,4,5,6,7,8
+View.Repository	Ctrl+Alt+F4	Global	0,1,2,3,4,5,6,7,8
+View.ResourceView	Ctrl+Shift+E	Global	0,1,2,3,4,5,6,7
+View.ResourceView	Ctrl+W, Ctrl+R	Global	4
+View.ResourceView	Ctrl+W, R	Global	4
+View.ServerExplorer	Ctrl+Alt+S	Global	0,2,3,4,5,6,7,8
+View.ServerExplorer	Ctrl+W, Ctrl+L	Global	4
+View.ServerExplorer	Ctrl+W, L	Global	4
+View.ShowSmartTag	Ctrl+.	CSS 编辑器	0,1,2,3,4,5,6,7,8
+View.ShowSmartTag	Ctrl+.	HTML 编辑器	0,1,2,3,4,5,6,7,8
+View.ShowSmartTag	Ctrl+J	HTML 编辑器设计视图	7
+View.ShowSmartTag	Shift+Alt+F10	Global	0,1,2,3,4,5,6,7,8
+View.ShowSmartTag	Shift+Alt+F10	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+View.ShowStackTraceExplorer	Ctrl+E, Ctrl+S	Global	0,1,2,3,4,5,6,7,8
+View.ShowTaskStatusCenter	Ctrl+E, Ctrl+T	Global	0,1,2,3,4,5,6,7,8
+View.SolutionExplorer	Alt+0	Global	5
+View.SolutionExplorer	Ctrl+Alt+J	Global	7
+View.SolutionExplorer	Ctrl+Alt+L	Global	0,1,2,3,4,5,6,8
+View.SolutionExplorer	Ctrl+R	Global	3
+View.SolutionExplorer	Ctrl+R	Text Editor	3
+View.SolutionExplorer	Ctrl+Shift+E	Global	8
+View.SolutionExplorer	Ctrl+W, Ctrl+S	Global	4
+View.SolutionExplorer	Ctrl+W, S	Global	4
+View.SQLServerObjectExplorer	Ctrl+\, Ctrl+S	Global	0,1,2,3,4,5,6,7,8
+View.SynchronizeViews	Ctrl+Shift+Y	HTML 编辑器源视图	0,1,2,3,4,5,6,7,8
+View.TaskList	Ctrl+\, Ctrl+T	Global	0,1,2,3,4,5,6,7,8
+View.TaskList	Ctrl+\, T	Global	0,1,2,3,4,5,6,7,8
+View.TaskList	Ctrl+Alt+D	Global	1
+View.TaskList	Ctrl+Alt+K	Global	3,7
+View.TaskList	Ctrl+W, Ctrl+T	Global	4
+View.TaskList	Ctrl+W, T	Global	4
+View.TaskRunnerExplorer	Ctrl+Alt+Backsapce	Global	0,1,2,3,4,5,6,7,8
+View.Terminal	Ctrl+`	Global	0,2,3,4,5,6,7
+View.TfsTeamExplorer	Ctrl+\, Ctrl+M	Global	0,1,2,3,4,5,6,7,8
+View.TfsTeamExplorer	Ctrl+Shift+G	Global	8
+View.Toolbox	Ctrl+Alt+X	Global	0,1,2,3,4,5,6,7,8
+View.Toolbox	Ctrl+W, Ctrl+X	Global	4
+View.Toolbox	Ctrl+W, X	Global	4
+View.UnityProjectExplorer	Shift+Alt+E	Global	0,1,2,3,4,5,6,7,8
+View.UnpublishedCommits	Ctrl+E, Ctrl+C	Global	0,2,3,4,5,6,7,8
+View.ViewCode	Ctrl+Alt+0	Global	6
+View.ViewCode	F7	设置设计器	0,1,2,3,4,5,6,7,8
+View.ViewCode	F7	Global	0,1,2,3,4,7,8
+View.ViewDesigner	Shift+F7	Global	0,1,2,3,4,6,7,8
+View.ViewDesigner	Shift+F7	HTML 编辑器源视图	0,1,2,3,4,5,6,7,8
+View.ViewMarkup	Shift+F7	HTML 编辑器设计视图	0,1,2,3,4,5,6,7,8
+View.ZoomIn	Ctrl+=	Global	8
+View.ZoomIn	Ctrl+Shift+.	Global	0,1,2,3,4,5,6,7,8
+View.ZoomOut	Ctrl+-	Global	8
+View.ZoomOut	Ctrl+Shift+,	Global	0,1,2,3,4,5,6,7,8
+ViewFileInScriptPanel	Shift+Alt+PgDn	Microsoft SQL Server Data Tools，表设计器	0,1,2,3,4,5,6,7,8
+VisualizeMacroExpansion	Ctrl+M, Ctrl+V	Text Editor	0,1,2,3,4,6,8
+Window.ActivateDocumentWindow	Alt+0	Global	6
+Window.ActivateDocumentWindow	Esc	Global	0,1,2,3,4,5,6,7,8
+Window.ActivateQuickLaunchPreviousCategory	Ctrl+Shift+Q	Global	0,1,2,3,4,5,6,7,8
+Window.ActivateSolutionExplorerSearch	Ctrl+;	Global	0,1,2,3,4,5,6,7,8
+Window.ActivateWindowSearch	Alt+`	Global	0,2,3,4,5,6,7,8
+Window.AddTabtoSelection	Ctrl+Shift+Alt+空格键	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout1	Ctrl+Alt+1	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout10	Ctrl+Alt+0	Global	0,1,2,3,4,5,7,8
+Window.ApplyWindowLayout2	Ctrl+Alt+2	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout3	Ctrl+Alt+3	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout4	Ctrl+Alt+4	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout5	Ctrl+Alt+5	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout6	Ctrl+Alt+6	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout7	Ctrl+Alt+7	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout8	Ctrl+Alt+8	Global	0,1,2,3,4,5,6,7,8
+Window.ApplyWindowLayout9	Ctrl+Alt+9	Global	0,1,2,3,4,5,6,7,8
+Window.Close	Shift+Esc	Global	0,1,2,4,5,6,7,8
+Window.CloseAllDocuments	Ctrl+K, Ctrl+W	Global	8
+Window.CloseDocumentWindow	Ctrl+F4	Global	0,1,2,3,4,5,6,7,8
+Window.CloseDocumentWindow	Ctrl+W	Text Editor	8
+Window.CloseToolWindow	Shift+Esc	Global	3
+Window.KeepTabOpen	Ctrl+Alt+Home	Global	0,1,2,3,4,5,6,7,8
+Window.KeepTabOpen	Ctrl+K, Enter	Global	8
+Window.MovetoNavigationBar	Ctrl+F2	Global	0,1,2,3,4,5,7,8
+Window.MovetoNavigationBar	Ctrl+F8	Global	6
+Window.NewWindow	Ctrl+K, O	Text Editor	8
+Window.NextDocumentWindow	Ctrl+选项卡	Global	5,7
+Window.NextDocumentWindow	Ctrl+F6	Global	0,1,2,3,4,5,6,7,8
+Window.NextDocumentWindowNav	Ctrl+选项卡	Global	0,1,2,3,4,6,8
+Window.NextPane	Alt+F6	Global	0,1,2,3,4,5,6,7,8
+Window.NextPane	F6	Global	5
+Window.NextSplitPane	F6	Global	0,1,2,3,6,7,8
+Window.NextTab	Ctrl+Alt+PgDn	Global	0,1,2,3,4,5,6,7,8
+Window.NextTab	Ctrl+PgDn	Global	0,1,2,3,4,5,6,7,8
+Window.NextTabandAddtoSelection	Ctrl+Shift+Alt+PgDn	Global	0,1,2,3,4,5,6,7,8
+Window.NextToolWindow	Alt+F7	Global	3
+Window.NextToolWindowNav	Alt+F7	Global	0,1,2,4,5,7,8
+Window.PreviousDocumentWindow	Ctrl+Shift+选项卡	Global	5,7
+Window.PreviousDocumentWindow	Ctrl+Shift+F6	Global	0,1,2,3,4,5,6,7,8
+Window.PreviousDocumentWindowNav	Ctrl+Shift+选项卡	Global	0,1,2,3,4,6,8
+Window.PreviousPane	Shift+Alt+F6	Global	0,1,2,3,4,5,6,7,8
+Window.PreviousPane	Shift+F6	Global	5
+Window.PreviousSplitPane	Shift+F6	Global	0,1,2,3,6,7,8
+Window.PreviousTab	Ctrl+Alt+PgUp	Global	0,1,2,3,4,5,6,7,8
+Window.PreviousTab	Ctrl+PgUp	Global	0,1,2,3,4,5,6,7,8
+Window.PreviousTab	Ctrl+PgUp	HTML 编辑器源视图	3
+Window.PreviousTabandAddtoSelection	Ctrl+Shift+Alt+PgUp	Global	0,1,2,3,4,5,6,7,8
+Window.PreviousToolWindow	Shift+Alt+F7	Global	3
+Window.PreviousToolWindowNav	Shift+Alt+F7	Global	0,1,2,4,5,7,8
+Window.QuickLaunch	Ctrl+Q	Global	0,1,2,3,4,5,6,7,8
+Window.QuickLaunch	Ctrl+Shift+A	Global	1
+Window.QuickLaunch	Ctrl+Shift+P	Global	8
+Window.QuickLaunch	F1	Global	8
+Window.RestoreClosedTab	Ctrl+K, Ctrl+Z	Global	0,1,2,3,4,6,7,8
+Window.RestoreClosedTab	Ctrl+Shift+T	Global	8
+Window.ShowEzMDIFileList	Ctrl+Alt+下箭头	Global	0,2,3,4,5,6,7
+Window.Toggle	Shift+Alt+V	工作项查询视图	0,1,2,3,4,5,6,7,8
+Window.Toggle	Shift+Alt+V	工作项结果视图	0,1,2,3,4,5,6,7,8
+XML.StartXSLTDebugging	Alt+F5	XML (文本)编辑器	0,1,2,3,4,5,6,7,8
+XML.StartXSLTWithoutDebugging	Ctrl+Alt+F5	XML (文本)编辑器	0,1,2,3,4,5,6,7,8
+XsdDesigner.ShowContentModelView	Ctrl+2	XML 架构设计器	0,1,2,3,4,5,6,7,8
+XsdDesigner.ShowGraphView	Ctrl+3	XML 架构设计器	0,1,2,3,4,5,6,7,8
+XsdDesigner.ShowStartView	Ctrl+1	XML 架构设计器	0,1,2,3,4,5,6,7,8

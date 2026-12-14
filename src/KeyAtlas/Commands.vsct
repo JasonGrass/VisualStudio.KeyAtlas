@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable">
+  <Extern href="stdidcmd.h" />
+  <Extern href="vsshlids.h" />
+  <Commands package="ShortcutPackage">
+    <Groups>
+      <Group guid="ShortcutCommands" id="ToolsGroup" priority="0x0600">
+        <Parent guid="guidSHLMainMenu" id="IDM_VS_MENU_TOOLS" />
+      </Group>
+    </Groups>
+    <Buttons>
+      <Button guid="ShortcutCommands" id="OpenStudio" priority="0x0100" type="Button">
+        <Parent guid="ShortcutCommands" id="ToolsGroup" />
+        <Strings>
+          <ButtonText>KeyAtlas(&amp;K)…</ButtonText>
+          <CommandName>KeyAtlas</CommandName>
+          <CanonicalName>KeyAtlas</CanonicalName>
+        </Strings>
+      </Button>
+    </Buttons>
+  </Commands>
+  <Symbols>
+    <GuidSymbol name="ShortcutPackage" value="{5ecc45b6-628a-4dde-b6bc-55c444a77340}" />
+    <GuidSymbol name="ShortcutCommands" value="{c84c3616-4377-4a04-9824-dc20d28588ad}">
+      <IDSymbol name="ToolsGroup" value="0x1020" />
+      <IDSymbol name="OpenStudio" value="0x0100" />
+    </GuidSymbol>
+  </Symbols>
+</CommandTable>

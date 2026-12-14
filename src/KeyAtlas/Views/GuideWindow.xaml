@@ -1,0 +1,158 @@
+﻿<Window x:Class="KeyAtlas.GuideWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:vs="clr-namespace:Microsoft.VisualStudio.Shell;assembly=Microsoft.VisualStudio.Shell.15.0"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="KeyAtlas Settings" Width="930" Height="685" MinWidth="765" MinHeight="480"
+        WindowStyle="None" WindowStartupLocation="CenterOwner" ShowInTaskbar="False" UseLayoutRounding="True"
+        FontFamily="Segoe UI, Microsoft YaHei UI" FontSize="14" TextOptions.TextFormattingMode="Display"
+        Background="{DynamicResource Surface}" Foreground="{DynamicResource Ink}">
+  <WindowChrome.WindowChrome>
+    <WindowChrome CaptionHeight="56" ResizeBorderThickness="6" GlassFrameThickness="0" CornerRadius="0" UseAeroCaptionButtons="False"/>
+  </WindowChrome.WindowChrome>
+  <Window.Resources>
+    <ResourceDictionary Source="/KeyAtlas;component/Views/Theme.xaml"/>
+  </Window.Resources>
+  <Border BorderBrush="{DynamicResource Line}" BorderThickness="1">
+    <DockPanel>
+      <DockPanel DockPanel.Dock="Top" Height="56" Margin="20,0,12,0">
+        <Button Name="CloseGuide" WindowChrome.IsHitTestVisibleInChrome="True" DockPanel.Dock="Right" Style="{StaticResource CaptionButton}"
+                FontFamily="Segoe MDL2 Assets" VerticalAlignment="Center" Content="&#xE8BB;" AutomationProperties.Name="{Binding Close}" Click="CloseClick"/>
+        <Image Source="{StaticResource Mark}" Width="28" Height="28" Margin="0,0,10,0"/>
+        <TextBlock Text="KeyAtlas" FontSize="17" VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,9,0"/>
+        <TextBlock Text="{Binding Settings}" Foreground="{DynamicResource Muted}" VerticalAlignment="Center"/>
+      </DockPanel>
+      <Button Name="Done" DockPanel.Dock="Bottom" Content="{Binding Close}" IsCancel="True" Click="CloseClick" Margin="24,10,24,14" HorizontalAlignment="Right" Style="{StaticResource Primary}"/>
+      <Grid>
+        <Grid.ColumnDefinitions><ColumnDefinition Width="195"/><ColumnDefinition/></Grid.ColumnDefinitions>
+        <Border Background="{DynamicResource Side}" Padding="12,16" BorderBrush="{DynamicResource Line}" BorderThickness="0,1,1,1">
+          <ListBox Name="Navigation" Background="Transparent" BorderThickness="0" SelectedIndex="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+            <ListBoxItem Name="SourcesTab" AutomationProperties.Name="{Binding Sources}">
+              <StackPanel Orientation="Horizontal">
+                <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8F1;" Margin="0,2,11,0"/>
+                <TextBlock Text="{Binding Sources}"/>
+              </StackPanel>
+            </ListBoxItem>
+            <ListBoxItem Name="HelpTab" AutomationProperties.Name="{Binding Help}">
+              <StackPanel Orientation="Horizontal">
+                <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE897;" Margin="0,2,11,0"/>
+                <TextBlock Text="{Binding Help}"/>
+              </StackPanel>
+            </ListBoxItem>
+            <ListBoxItem Name="LanguageTab" AutomationProperties.Name="{Binding Language}">
+              <StackPanel Orientation="Horizontal">
+                <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE774;" Margin="0,2,11,0"/>
+                <TextBlock Text="{Binding Language}"/>
+              </StackPanel>
+            </ListBoxItem>
+          </ListBox>
+        </Border>
+        <Grid Grid.Column="1" Margin="24,14,16,0">
+          <Grid.Resources>
+            <BooleanToVisibilityConverter x:Key="Show"/>
+          </Grid.Resources>
+          <DockPanel Visibility="{Binding IsSelected, ElementName=SourcesTab, Converter={StaticResource Show}}">
+            <TextBlock DockPanel.Dock="Top" Text="{Binding Sources}" FontWeight="SemiBold" FontSize="21"/>
+            <TextBlock DockPanel.Dock="Top" Text="{Binding SourceHint}" Style="{StaticResource Body}"/>
+            <Border DockPanel.Dock="Top" BorderThickness="1" BorderBrush="{DynamicResource Line}" CornerRadius="6" Padding="10,8" Margin="0,0,10,12">
+              <Grid>
+                <TextBlock Name="FilterHint" Text="{Binding SourceSearch}" Foreground="{DynamicResource Muted}" IsHitTestVisible="False"/>
+                <TextBox Name="SourceFilter" TextChanged="FilterChanged" Background="Transparent" Foreground="{DynamicResource Ink}" CaretBrush="{DynamicResource Ink}"
+                         BorderThickness="0" AutomationProperties.Name="{Binding SourceSearch}"/>
+              </Grid>
+            </Border>
+            <Grid>
+              <TextBlock Name="NoSource" Text="{Binding NoSource}" Style="{StaticResource Body}"/>
+              <ListBox Name="SourceList" Background="Transparent" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                       VirtualizingPanel.VirtualizationMode="Recycling" VirtualizingPanel.ScrollUnit="Pixel">
+                <ListBox.ItemContainerStyle>
+                  <Style TargetType="ListBoxItem">
+                    <Setter Property="Foreground" Value="{DynamicResource Ink}"/>
+                    <Setter Property="Template">
+                      <Setter.Value>
+                        <ControlTemplate TargetType="ListBoxItem"><ContentPresenter Margin="0,0,8,0"/></ControlTemplate>
+                      </Setter.Value>
+                    </Setter>
+                  </Style>
+                </ListBox.ItemContainerStyle>
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                      <Border BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="8" Padding="14,11" Margin="0,0,0,9">
+                        <StackPanel>
+                          <DockPanel>
+                            <Border DockPanel.Dock="Right" Background="{DynamicResource Tint}" CornerRadius="5" Padding="8,3" Margin="8,0,0,0">
+                              <TextBlock Text="{Binding Count}" FontSize="12" Foreground="{DynamicResource Accent}"/>
+                            </Border>
+                            <TextBlock Text="{Binding Title}" TextWrapping="Wrap" FontWeight="SemiBold" FontSize="15"/>
+                          </DockPanel>
+                          <TextBlock Text="{Binding Kind}" Foreground="{DynamicResource Accent}" Margin="0,3,0,4" FontSize="13"/>
+                          <TextBox Text="{Binding Path, Mode=OneWay}" Background="Transparent" BorderThickness="0" Padding="0" IsReadOnly="True"
+                                   TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="13"/>
+                        </StackPanel>
+                      </Border>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+              </ListBox>
+            </Grid>
+          </DockPanel>
+          <StackPanel Visibility="{Binding IsSelected, ElementName=LanguageTab, Converter={StaticResource Show}}">
+            <TextBlock Text="{Binding Language}" FontWeight="SemiBold" FontSize="21"/>
+            <TextBlock Text="{Binding LanguageHint}" Style="{StaticResource Body}"/>
+            <ComboBox Name="LanguageSelector" HorizontalAlignment="Left" Width="295" Style="{StaticResource ScopePicker}"
+                      AutomationProperties.Name="{Binding Language}" SelectionChanged="LanguageChanged">
+              <ComboBoxItem Content="{Binding Follow}" Tag="auto"/>
+              <ComboBoxItem Content="简体中文" Tag="zh-hans"/>
+              <ComboBoxItem Content="English" Tag="en"/>
+            </ComboBox>
+          </StackPanel>
+          <ScrollViewer Visibility="{Binding IsSelected, ElementName=HelpTab, Converter={StaticResource Show}}" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="0,0,10,0">
+              <TextBlock Text="{Binding GuideTitle}" FontSize="21" TextWrapping="Wrap" FontWeight="SemiBold"/>
+              <TextBlock Text="{Binding GuideIntro}" Style="{StaticResource Body}"/>
+              <Border CornerRadius="10" Background="{DynamicResource Side}" Padding="10,17" Margin="0,0,0,18">
+                <UniformGrid Rows="1" Columns="3">
+                  <StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                      <TextBlock Text="01" FontFamily="Consolas" FontWeight="Bold" Foreground="{DynamicResource Accent}" VerticalAlignment="Center" Margin="0,0,7,0"/>
+                      <TextBlock Text="{Binding StepOne}" FontWeight="SemiBold"/>
+                    </StackPanel>
+                    <Border Margin="8,10,8,0" CornerRadius="7" BorderThickness="1,1,1,3" BorderBrush="{DynamicResource Line}" Background="{DynamicResource Surface}" Padding="4,10">
+                      <TextBlock FontSize="14" FontWeight="SemiBold" Text="Ctrl + N" Foreground="{DynamicResource Ink}" HorizontalAlignment="Center"/>
+                    </Border>
+                  </StackPanel>
+                  <StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                      <TextBlock Text="02" FontFamily="Consolas" FontWeight="Bold" Foreground="{DynamicResource Accent}" VerticalAlignment="Center" Margin="0,0,7,0"/>
+                      <TextBlock Text="{Binding StepTwo}" FontWeight="SemiBold"/>
+                    </StackPanel>
+                    <Border Margin="8,10,8,0" CornerRadius="7" BorderThickness="1,1,1,3" BorderBrush="{DynamicResource Accent}" Background="{DynamicResource Tint}" Padding="4,10">
+                      <TextBlock FontSize="14" FontWeight="SemiBold" Text="{Binding NewFile}" Foreground="{DynamicResource Ink}" HorizontalAlignment="Center"/>
+                    </Border>
+                  </StackPanel>
+                  <StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                      <TextBlock Text="03" FontFamily="Consolas" FontWeight="Bold" Foreground="{DynamicResource Accent}" VerticalAlignment="Center" Margin="0,0,7,0"/>
+                      <TextBlock Text="{Binding StepThree}" FontWeight="SemiBold"/>
+                    </StackPanel>
+                    <Border Margin="8,10,8,0" CornerRadius="7" BorderThickness="1,1,1,3" BorderBrush="#473AA6" Background="#6154DC" Padding="4,10">
+                      <TextBlock FontSize="14" FontWeight="SemiBold" Text="{Binding Save}" Foreground="White" HorizontalAlignment="Center"/>
+                    </Border>
+                  </StackPanel>
+                </UniformGrid>
+              </Border>
+              <TextBlock Text="{Binding GuideFind}" Style="{StaticResource Heading}"/>
+              <TextBlock Text="{Binding GuideFindText}" Style="{StaticResource Body}"/>
+              <TextBlock Text="{Binding GuideScope}" Style="{StaticResource Heading}"/>
+              <TextBlock Text="{Binding GuideScopeText}" Style="{StaticResource Body}"/>
+              <TextBlock Text="{Binding GuideMore}" Style="{StaticResource Heading}"/>
+              <TextBlock Text="{Binding GuideMoreText}" Style="{StaticResource Body}"/>
+              <TextBlock Text="{Binding GuideUndo}" Style="{StaticResource Heading}"/>
+              <TextBlock Text="{Binding GuideUndoText}" Style="{StaticResource Body}"/>
+              <TextBlock Text="{Binding GuideKeyboard}" Style="{StaticResource Heading}"/>
+              <TextBlock Text="{Binding GuideKeyboardText}" Style="{StaticResource Body}"/>
+            </StackPanel>
+          </ScrollViewer>
+        </Grid>
+      </Grid>
+    </DockPanel>
+  </Border>
+</Window>

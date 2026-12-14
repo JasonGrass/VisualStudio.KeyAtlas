@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+    <CompilerGeneratedFilesOutputPath>obj\$(Configuration)\generated</CompilerGeneratedFilesOutputPath>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Threading.Tasks.Extensions" Version="4.5.4" />
+    <PackageReference Include="dotnetCampus.SourceLocalizations" Version="0.1.1-alpha.2" />
+    <EmbeddedResource Include="../../assets/catalog/*.tsv" LogicalName="KeyAtlas.%(Filename)%(Extension)" />
+    <InternalsVisibleTo Include="KeyAtlas" />
+    <InternalsVisibleTo Include="KeyAtlas.Tests" />
+  </ItemGroup>
+</Project>

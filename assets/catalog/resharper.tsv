@@ -1,0 +1,203 @@
+# https://www.jetbrains.com/help/resharper/Reference__Keyboard_Shortcuts.html
+ReSharper.ReSharper_AltEnter	Alt+Enter	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_AltEnter	Alt+Enter	ReSharper · Visual Studio
+ReSharper.ReSharper_ApplyCodeStyle	Ctrl+Alt+S	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ApplyCodeStyle	Ctrl+Alt+S	ReSharper · Visual Studio
+ReSharper.ReSharper_BlockComment	Ctrl+Shift+/	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_BlockComment	Ctrl+Shift+/	ReSharper · Visual Studio
+ReSharper.ReSharper_BookmarksBookmarksMenu	Ctrl+`	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_BookmarksBookmarksMenu	Ctrl+`	ReSharper · Visual Studio
+ReSharper.ReSharper_ChangeSignature	Ctrl+F6	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ChangeSignature	Ctrl+R, S	ReSharper · Visual Studio
+ReSharper.ReSharper_CleanupCode	Ctrl+Alt+F	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CleanupCode	Ctrl+E, C	ReSharper · Visual Studio
+ReSharper.ReSharper_CompleteCodeBasic	Ctrl+Space	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CompleteCodeBasic	Ctrl+Space	ReSharper · Visual Studio
+ReSharper.ReSharper_CompleteCodeSmart	Ctrl+Alt+Space	ReSharper · Visual Studio
+ReSharper.ReSharper_CompleteCodeSmart	Ctrl+Shift+Space	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CompleteCodeTypeName	Ctrl+Alt+Space	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CompleteCodeTypeName	Shift+Alt+Space	ReSharper · Visual Studio
+ReSharper.ReSharper_CompleteStatement	Ctrl+Shift+Enter	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CompleteStatement	Ctrl+Shift+Enter	ReSharper · Visual Studio
+ReSharper.ReSharper_CopyFqn	Ctrl+Shift+Alt+C	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CopyFqn	Ctrl+Shift+Alt+C	ReSharper · Visual Studio
+ReSharper.ReSharper_CppDocument	Ctrl+/	ReSharper · Visual Studio
+ReSharper.ReSharper_CurrentConfigDebugAlt	Alt+F5	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CurrentConfigDebugAlt	Alt+F5	ReSharper · Visual Studio
+ReSharper.ReSharper_CurrentConfigRunAlt	Ctrl+Alt+F5	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_CurrentConfigRunAlt	Ctrl+Alt+F5	ReSharper · Visual Studio
+ReSharper.ReSharper_DuplicateText	Ctrl+D	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_DuplicateText	Ctrl+D	ReSharper · Visual Studio
+ReSharper.ReSharper_EnableDaemon	Ctrl+Shift+Alt+8	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_EnableDaemon	Ctrl+Shift+Alt+8	ReSharper · Visual Studio
+ReSharper.ReSharper_EncapsulateField	Ctrl+R, E	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_EncapsulateField	Ctrl+R, E	ReSharper · Visual Studio
+ReSharper.ReSharper_ExploreStackTrace	Ctrl+E, T	ReSharper · Visual Studio
+ReSharper.ReSharper_ExploreStackTrace	Ctrl+Shift+E	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ExtendSelection	Ctrl+Alt+Right Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_ExtendSelection	Ctrl+W	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ExtractMethod	Ctrl+Alt+M	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ExtractMethod	Ctrl+R, M	ReSharper · Visual Studio
+ReSharper.ReSharper_FindUsages	Alt+F7	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_FindUsages	Shift+F12	ReSharper · Visual Studio
+ReSharper.ReSharper_FindUsagesAdvanced	Ctrl+Shift+Alt+F12	ReSharper · Visual Studio
+ReSharper.ReSharper_FindUsagesAdvanced	Shift+Alt+F7	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ForceCompleteItem	Ctrl+Enter	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ForceCompleteItem	Ctrl+Enter	ReSharper · Visual Studio
+ReSharper.ReSharper_Generate	Alt+Ins	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_Generate	Alt+Ins	ReSharper · Visual Studio
+ReSharper.ReSharper_GenerateFileBesides	Ctrl+Alt+Ins	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GenerateFileBesides	Ctrl+Alt+Ins	ReSharper · Visual Studio
+ReSharper.ReSharper_GenerateUnitTestAction	Ctrl+T, C	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GenerateUnitTestAction	Ctrl+U, C	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoAction	Ctrl+Shift+A	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoAction	Ctrl+Shift+A	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoBase	Alt+Home	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoBase	Ctrl+U	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoBreakpoints	Ctrl+Alt+F9	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoBreakpoints	Ctrl+Alt+F9	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoContainingDeclaration	Ctrl+[	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoContainingDeclaration	Ctrl+[	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoDeclaration	Ctrl+B	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoDeclaration	F12	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoFile	Ctrl+Shift+N	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoFile	Ctrl+Shift+T	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoFileMember	Alt+\	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoFileMember	Ctrl+F12	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoImplementations	Ctrl+F12	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoImplementations	Ctrl+Shift+Alt+B	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoInheritors	Alt+End	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoInheritors	Ctrl+Alt+B	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoLastEditLocation	Ctrl+Shift+Bkspce	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoLastEditLocation	Ctrl+Shift+Bkspce	ReSharper · Visual Studio
+ReSharper.ReSharper_GoToLinkedTypesAction	Ctrl+T, F	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GoToLinkedTypesAction	Ctrl+U, F	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoNextErrorInSolution	Alt+F12	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoNextErrorInSolution	Shift+Alt+PgDn	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoNextHighlight	Alt+PgDn	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoNextHighlight	F12	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoNextMember	Alt+Down Arrow	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoNextMember	Alt+Down Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoPrevErrorInSolution	Shift+Alt+F12	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoPrevErrorInSolution	Shift+Alt+PgUp	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoPrevHighlight	Alt+PgUp	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoPrevHighlight	Shift+F12	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoPrevMember	Alt+Up Arrow	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoPrevMember	Alt+Up Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoRecentEdits	Ctrl+Shift+,	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoRecentEdits	Ctrl+Shift+Alt+Bkspce	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoRecentFiles	Ctrl+,	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoRecentFiles	Ctrl+E	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoRelatedFiles	Ctrl+Alt+F7	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoRelatedFiles	Ctrl+Shift+Alt+G	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoSymbol	Ctrl+Shift+Alt+N	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoSymbol	Shift+Alt+T	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoType	Ctrl+N	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_GotoType	Ctrl+T	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoTypeDeclaration	Ctrl+Shift+F11	ReSharper · Visual Studio
+ReSharper.ReSharper_GotoTypeDeclaration	Ctrl+Shift+T	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_HighlightUsages	Ctrl+Shift+F7	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_HighlightUsages	Shift+Alt+F11	ReSharper · Visual Studio
+ReSharper.ReSharper_InlineVariable	Ctrl+Alt+N	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_InlineVariable	Ctrl+R, I	ReSharper · Visual Studio
+ReSharper.ReSharper_InspectThis	Ctrl+Shift+Alt+A	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_InspectThis	Ctrl+Shift+Alt+A	ReSharper · Visual Studio
+ReSharper.ReSharper_IntroduceField	Ctrl+Alt+D	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_IntroduceField	Ctrl+R, F	ReSharper · Visual Studio
+ReSharper.ReSharper_IntroduceParameter	Ctrl+Alt+P	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_IntroduceParameter	Ctrl+R, P	ReSharper · Visual Studio
+ReSharper.ReSharper_IntroVariable	Ctrl+Alt+V	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_IntroVariable	Ctrl+R, V	ReSharper · Visual Studio
+ReSharper.ReSharper_JoinLines	Ctrl+Shift+J	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_LineComment	Ctrl+/	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_LineComment	Ctrl+Alt+/	ReSharper · Visual Studio
+ReSharper.ReSharper_LiveTemplatesInsert	Ctrl+E, L	ReSharper · Visual Studio
+ReSharper.ReSharper_LiveTemplatesInsert	Ctrl+J	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_LocateInSolutionOrAssemblyExplorer	Shift+Alt+L	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_LocateInSolutionOrAssemblyExplorer	Shift+Alt+L	ReSharper · Visual Studio
+ReSharper.ReSharper_Move	Ctrl+R, O	ReSharper · Visual Studio
+ReSharper.ReSharper_Move	F6	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_MoveDown	Ctrl+Shift+Alt+Down Arrow	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_MoveDown	Ctrl+Shift+Alt+Down Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_MoveLeft	Ctrl+Shift+Alt+Left Arrow	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_MoveLeft	Ctrl+Shift+Alt+Left Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_MoveRight	Ctrl+Shift+Alt+Right Arrow	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_MoveRight	Ctrl+Shift+Alt+Right Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_MoveUp	Ctrl+Shift+Alt+Up Arrow	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_MoveUp	Ctrl+Shift+Alt+Up Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_NavigateTo	Alt+`	ReSharper · Visual Studio
+ReSharper.ReSharper_NavigateTo	Ctrl+Shift+G	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_OptimizeReferences	Ctrl+Alt+Y	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_OptimizeReferences	Ctrl+Alt+Y	ReSharper · Visual Studio
+ReSharper.ReSharper_ParameterInfoGoToPreviousSignature	Ctrl+Shift+Alt+Space	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ParameterInfoGoToPreviousSignature	Ctrl+Shift+Alt+Space	ReSharper · Visual Studio
+ReSharper.ReSharper_ParameterInfoShow	Ctrl+P	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ParameterInfoShow	Ctrl+Shift+Space	ReSharper · Visual Studio
+ReSharper.ReSharper_PasteMultiple	Ctrl+Shift+V	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_PasteMultiple	Ctrl+Shift+V	ReSharper · Visual Studio
+ReSharper.ReSharper_ProfileAllTestsInCurrentContextWithMemoryUnit	Ctrl+T, M	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ProfileAllTestsInCurrentContextWithMemoryUnit	Ctrl+U, M	ReSharper · Visual Studio
+ReSharper.ReSharper_QuickDoc	Ctrl+Q	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_QuickDoc	Ctrl+Shift+F1	ReSharper · Visual Studio
+ReSharper.ReSharper_RefactorThis	Ctrl+Shift+R	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_RefactorThis	Ctrl+Shift+R	ReSharper · Visual Studio
+ReSharper.ReSharper_ReformatCode	Ctrl+Alt+Enter	ReSharper · Visual Studio
+ReSharper.ReSharper_ReformatCode	Ctrl+Alt+L	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_Rename	Ctrl+R, R	ReSharper · Visual Studio
+ReSharper.ReSharper_Rename	F2	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ResultListGoToNextLocation	Ctrl+Alt+PgDn	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ResultListGoToNextLocation	Ctrl+Alt+PgDn	ReSharper · Visual Studio
+ReSharper.ReSharper_ResultListGoToPrevLocation	Ctrl+Alt+PgUp	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ResultListGoToPrevLocation	Ctrl+Alt+PgUp	ReSharper · Visual Studio
+ReSharper.ReSharper_RunConfigSettings	Ctrl+Shift+Alt+R	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_RunConfigSettings	Ctrl+Shift+Alt+R	ReSharper · Visual Studio
+ReSharper.ReSharper_SafeDelete	Alt+Del	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_SafeDelete	Ctrl+R, D	ReSharper · Visual Studio
+ReSharper.ReSharper_SelectContainingDeclaration	Ctrl+Shift+[	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_SelectContainingDeclaration	Ctrl+Shift+[	ReSharper · Visual Studio
+ReSharper.ReSharper_ShowCodeStructure	Ctrl+Alt+F	ReSharper · Visual Studio
+ReSharper.ReSharper_ShowCodeStructure	Ctrl+F11	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ShowFindResults	Ctrl+Alt+F12	ReSharper · Visual Studio
+ReSharper.ReSharper_ShowFindResults	Ctrl+Alt+U	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ShowInspectionWindow	Ctrl+Alt+,	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ShowInspectionWindow	Ctrl+Alt+V	ReSharper · Visual Studio
+ReSharper.ReSharper_ShowTodoExplorer	Ctrl+Alt+.	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ShowTodoExplorer	Ctrl+Alt+D	ReSharper · Visual Studio
+ReSharper.ReSharper_ShowUnitTestExplorer	Ctrl+Alt+T	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ShowUnitTestExplorer	Ctrl+Alt+U	ReSharper · Visual Studio
+ReSharper.ReSharper_ShowUnitTestSessions	Ctrl+Alt+R	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ShowUnitTestSessions	Ctrl+Alt+T	ReSharper · Visual Studio
+ReSharper.ReSharper_ShowUsages	Ctrl+Alt+F7	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ShowUsages	Shift+Alt+F12	ReSharper · Visual Studio
+ReSharper.ReSharper_ShrinkSelection	Ctrl+Alt+Left Arrow	ReSharper · Visual Studio
+ReSharper.ReSharper_ShrinkSelection	Ctrl+Shift+W	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_SilentCleanupCode	Ctrl+E, F	ReSharper · Visual Studio
+ReSharper.ReSharper_SilentCleanupCode	Ctrl+Shift+Alt+F	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_StructuralNavigationBackward	Shift+Tab	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_StructuralNavigationBackward	Shift+Tab	ReSharper · Visual Studio
+ReSharper.ReSharper_SurroundWith	Ctrl+Alt+J	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_SurroundWith	Ctrl+E, U	ReSharper · Visual Studio
+ReSharper.ReSharper_SwitchHeaderSource	Alt+O	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_SwitchHeaderSource	Alt+O	ReSharper · Visual Studio
+ReSharper.ReSharper_ToggleInlayHints	Ctrl+Shift+Alt+5	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_ToggleInlayHints	Ctrl+Shift+Alt+5	ReSharper · Visual Studio
+ReSharper.ReSharper_TypeHierarchyBrowse	Ctrl+Alt+H	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_TypeHierarchyBrowse	Ctrl+E, H	ReSharper · Visual Studio
+ReSharper.ReSharper_UnitTestDebugContext	Ctrl+T, D	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_UnitTestDebugContext	Ctrl+U, D	ReSharper · Visual Studio
+ReSharper.ReSharper_UnitTestRunCurrentSession	Ctrl+T, Y	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_UnitTestRunCurrentSession	Ctrl+U, Y	ReSharper · Visual Studio
+ReSharper.ReSharper_UnitTestRunFromContext	Ctrl+T, R	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_UnitTestRunFromContext	Ctrl+U, R	ReSharper · Visual Studio
+ReSharper.ReSharper_UnitTestRunSolution	Ctrl+T, L	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_UnitTestRunSolution	Ctrl+U, L	ReSharper · Visual Studio
+ReSharper.ReSharper_UnitTestSessionAppendTests	Ctrl+T, A	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_UnitTestSessionAppendTests	Ctrl+U, A	ReSharper · Visual Studio
+ReSharper.ReSharper_UnitTestSessionNewSession	Ctrl+T, N	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_UnitTestSessionNewSession	Ctrl+U, N	ReSharper · Visual Studio
+ReSharper.ReSharper_UnitTestSessionRepeatPreviousRun	Ctrl+T, T	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_UnitTestSessionRepeatPreviousRun	Ctrl+U, U	ReSharper · Visual Studio
+ReSharper.ReSharper_WindowManagerActivateRecentTool	Ctrl+Alt+Bkspce	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_WindowManagerActivateRecentTool	Ctrl+Alt+Bkspce	ReSharper · Visual Studio
+ReSharper.ReSharper_WindowManagerCloseRecentTool	Ctrl+Shift+F4	ReSharper · IntelliJ IDEA
+ReSharper.ReSharper_WindowManagerCloseRecentTool	Ctrl+Shift+F4	ReSharper · Visual Studio

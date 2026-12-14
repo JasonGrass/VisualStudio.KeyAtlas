@@ -1,0 +1,30 @@
+﻿<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KeyAtlas/KeyAtlas.csproj" Id="e74f0211-a442-4309-a36d-c355bcc46a92" />
+    <Project Path="src/KeyAtlas.Core/KeyAtlas.Core.csproj" Id="fb5043bd-91b4-4581-b41f-e9994c24d63f" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KeyAtlas.Tests/KeyAtlas.Tests.csproj" />
+  </Folder>
+  <Folder Name="/build/">
+    <File Path="build/Build.ps1" />
+    <File Path="build/Export-Icon.ps1" />
+    <File Path="build/Export-VsCatalog.ps1" />
+    <File Path="build/Export-ReSharperCatalog.ps1" />
+    <File Path="build/Export-CodeMaidCatalog.ps1" />
+    <File Path="build/Export-VisualAssistCatalog.ps1" />
+  </Folder>
+  <Folder Name="/assets/">
+    <File Path="assets/KeyAtlas.png" />
+    <File Path="assets/catalog/vs17.tsv" />
+    <File Path="assets/catalog/vs18.tsv" />
+    <File Path="assets/catalog/resharper.tsv" />
+    <File Path="assets/catalog/codemaid.tsv" />
+    <File Path="assets/catalog/visualassist.tsv" />
+  </Folder>
+  <Folder Name="/docs/">
+    <File Path="AGENTS.md" />
+    <File Path="README.md" />
+    <File Path="README.en.md" />
+  </Folder>
+</Solution>

@@ -1,0 +1,83 @@
+﻿<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <Platform Condition="'$(Platform)' == ''">AnyCPU</Platform>
+    <ProjectGuid>{E74F0211-A442-4309-A36D-C355BCC46A92}</ProjectGuid>
+    <ProjectTypeGuids>{82b43b9b-a64c-4715-b499-d71e9ca2bd60};{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <RootNamespace>KeyAtlas</RootNamespace>
+    <AssemblyName>KeyAtlas</AssemblyName>
+    <OutputType>Library</OutputType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>latest</LangVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugType>portable</DebugType>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+    <DeployExtension Condition="'$(Configuration)' == 'Debug' and '$(BuildingInsideVisualStudio)' == 'true'">true</DeployExtension>
+    <DeployExtension Condition="'$(DeployExtension)' == ''">false</DeployExtension>
+    <RegisterWithCodebase>true</RegisterWithCodebase>
+    <GeneratePkgDefFile>true</GeneratePkgDefFile>
+    <IncludeAssemblyInVSIXContainer>true</IncludeAssemblyInVSIXContainer>
+    <IncludeDebugSymbolsInVSIXContainer>false</IncludeDebugSymbolsInVSIXContainer>
+    <StartAction>Program</StartAction>
+    <StartProgram>$(MSBuildExtensionsPath32)\..\Common7\IDE\devenv.exe</StartProgram>
+    <StartArguments>/RootSuffix Exp</StartArguments>
+    <AssemblySearchPaths>{HintPathFromItem};{TargetFrameworkDirectory};{GAC};{RawFileName}</AssemblySearchPaths>
+    <VsPublic>$(MSBuildExtensionsPath32)\..\Common7\IDE\PublicAssemblies</VsPublic>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="netstandard">
+      <HintPath>$(MSBuildProgramFiles32)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\netstandard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="dotnetCampus.Localizations">
+      <HintPath>..\KeyAtlas.Core\bin\$(Configuration)\net48\dotnetCampus.Localizations.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="Microsoft.VisualStudio.Interop">
+      <HintPath>$(VsPublic)\Microsoft.VisualStudio.Interop.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.VisualStudio.Shell.Framework">
+      <HintPath>$(VsPublic)\Microsoft.VisualStudio.Shell.Framework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.VisualStudio.Shell.15.0">
+      <HintPath>$(VsPublic)\Microsoft.VisualStudio.Shell.15.0.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.VisualStudio.Threading">
+      <HintPath>$(VsPublic)\Microsoft.VisualStudio.Threading.17.x\Microsoft.VisualStudio.Threading.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <CreatePkgDefReferencedAssemblies Include="$(VsPublic)\..\Microsoft.VisualStudio.Utilities.dll" />
+    <ProjectReference Include="..\KeyAtlas.Core\KeyAtlas.Core.csproj">
+      <Project>{FB5043BD-91B4-4581-B41F-E9994C24D63F}</Project>
+      <Name>KeyAtlas.Core</Name>
+      <Private>true</Private>
+      <IncludeOutputGroupsInVSIX>BuiltProjectOutputGroup;BuiltProjectOutputGroupDependencies</IncludeOutputGroupsInVSIX>
+    </ProjectReference>
+    <Compile Include="ShortcutPackage.cs" />
+    <Compile Include="Services\DteBindings.cs" />
+    <Compile Include="Views\ShortcutWindow.xaml.cs"><DependentUpon>ShortcutWindow.xaml</DependentUpon></Compile>
+    <Compile Include="Views\ShortcutWindow.Recording.cs"><DependentUpon>ShortcutWindow.xaml</DependentUpon></Compile>
+    <Compile Include="Views\GuideWindow.xaml.cs"><DependentUpon>GuideWindow.xaml</DependentUpon></Compile>
+    <Content Include="..\..\assets\KeyAtlas.png">
+      <Link>KeyAtlas.png</Link>
+      <IncludeInVSIX>true</IncludeInVSIX>
+    </Content>
+    <Page Include="Views\Theme.xaml;Views\ShortcutWindow.xaml;Views\GuideWindow.xaml"><Generator>MSBuild:Compile</Generator></Page>
+    <VSCTCompile Include="Commands.vsct"><ResourceName>Menus.ctmenu</ResourceName></VSCTCompile>
+    <None Include="source.extension.vsixmanifest" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\VSSDK\Microsoft.VsSDK.targets" />
+</Project>
