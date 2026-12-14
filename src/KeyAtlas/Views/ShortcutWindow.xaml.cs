@@ -73,8 +73,8 @@ public partial class ShortcutWindow : Window
         Close();
     }
 
-    private const string RepositoryUrl = "https://github.com/";
-    private const string SponsorUrl = "https://github.com/";
+    private const string RepositoryUrl = "https://github.com/JasonGrass/VisualStudio.KeyAtlas";
+    private const string SponsorUrl = RepositoryUrl;
     private void GitHubClick(object sender, RoutedEventArgs e) => OpenLink(RepositoryUrl);
     private void SponsorClick(object sender, RoutedEventArgs e) => OpenLink(SponsorUrl);
 
