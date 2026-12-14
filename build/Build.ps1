@@ -32,7 +32,7 @@ $package=Join-Path $root "src\KeyAtlas\bin\$Configuration\KeyAtlas.vsix"
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $archive=[IO.Compression.ZipFile]::OpenRead($package)
 try {
-    foreach($asset in 'KeyAtlas.dll','KeyAtlas.png','KeyAtlas.Core.dll','KeyAtlas.pkgdef','dotnetCampus.Localizations.dll','extension.vsixmanifest'){
+    foreach($asset in 'KeyAtlas.dll','KeyAtlas.png','KeyAtlas.Core.dll','KeyAtlas.pkgdef','dotnetCampus.Localizations.dll','extension.vsixmanifest','LICENSE.txt'){
         if(!$archive.GetEntry($asset)){ throw "Missing $asset" }
     }
 } finally { $archive.Dispose() }

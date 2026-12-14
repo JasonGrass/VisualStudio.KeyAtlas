@@ -5,6 +5,7 @@
     <Identity Id="VisualStudioShortcutsTool.5ecc45b6-628a-4dde-b6bc-55c444a77340" Version="1.2.0" Language="en-US" Publisher="KeyAtlas" />
     <DisplayName>KeyAtlas – Shortcut Explorer</DisplayName>
     <Description xml:space="preserve">Press a shortcut to discover Visual Studio and extension commands, compare schemes and replace conflicting bindings. 按键反查、跨方案推荐与快捷键改绑。</Description>
+    <License>LICENSE.txt</License>
     <Icon>KeyAtlas.png</Icon>
     <Tags>keyboard, shortcuts, 快捷键, keybindings</Tags>
   </Metadata>

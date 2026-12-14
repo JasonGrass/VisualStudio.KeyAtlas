@@ -78,3 +78,7 @@ $instance = Start-Process devenv.exe -ArgumentList '/RootSuffix KeyAtlasSeed /No
 ```
 
 Implement [ISchemeProvider](src/KeyAtlas.Core/Catalog/SchemeProviders.cs) and register it in [SchemeCatalog.Load](src/KeyAtlas.Core/Catalog/SchemeCatalog.cs). Reuse `ExtensionTableProvider` for tab-separated command ID, shortcut and scheme name columns. Record the source location and cover absent extensions, duplicate commands and representative shortcuts with tests.
+
+## License
+
+KeyAtlas is licensed under the [GNU General Public License version 3](LICENSE.txt) (GPL-3.0-only).

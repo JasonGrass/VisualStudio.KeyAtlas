@@ -70,6 +70,10 @@
     <Compile Include="Views\ShortcutWindow.xaml.cs"><DependentUpon>ShortcutWindow.xaml</DependentUpon></Compile>
     <Compile Include="Views\ShortcutWindow.Recording.cs"><DependentUpon>ShortcutWindow.xaml</DependentUpon></Compile>
     <Compile Include="Views\GuideWindow.xaml.cs"><DependentUpon>GuideWindow.xaml</DependentUpon></Compile>
+    <Content Include="..\..\LICENSE.txt">
+      <Link>LICENSE.txt</Link>
+      <IncludeInVSIX>true</IncludeInVSIX>
+    </Content>
     <Content Include="..\..\assets\KeyAtlas.png">
       <Link>KeyAtlas.png</Link>
       <IncludeInVSIX>true</IncludeInVSIX>

@@ -112,3 +112,7 @@ $instance = Start-Process devenv.exe -ArgumentList '/RootSuffix KeyAtlasSeed /No
 ### 接入更多扩展
 
 在 [SchemeProviders.cs](src/KeyAtlas.Core/Catalog/SchemeProviders.cs) 中实现 `ISchemeProvider`，在 [SchemeCatalog.Load](src/KeyAtlas.Core/Catalog/SchemeCatalog.cs) 注册。已有命令名的快照可以复用 `ExtensionTableProvider`，每行依次写命令 ID、按键、来源名，以制表符分隔。其他格式应记录来源路径并添加映射，同时补充未安装、重复命令和典型按键测试。
+
+## 许可证
+
+KeyAtlas 采用 [GNU 通用公共许可证第 3 版](LICENSE.txt)（GPL-3.0-only）。
